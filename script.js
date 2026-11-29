@@ -44,6 +44,10 @@ document.querySelectorAll('form[data-managed-form]').forEach(form => {
     button.textContent = english ? 'Sending…' : 'Gönderiliyor…';
     status.textContent = '';
     try {
+      const select = form.querySelector('select');
+      const serviceInterest = (select && select.value && select.selectedIndex >= 0)
+        ? select.options[select.selectedIndex].text.trim()
+        : 'unspecified';
       const response = await fetch(form.action, {method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
       if (!response.ok) throw new Error('Form was not accepted');
       form.reset();
@@ -51,6 +55,10 @@ document.querySelectorAll('form[data-managed-form]').forEach(form => {
         gtag('event', 'generate_lead', {
           event_category: 'engagement',
           event_label: candidate ? 'yetenek_havuzu_basvuru' : 'iletisim_talep_formu',
+          form_type: candidate ? 'candidate' : 'corporate',
+          language: english ? 'en' : 'tr',
+          page_path: window.location.pathname,
+          service_interest: serviceInterest,
           value: 1
         });
       }
