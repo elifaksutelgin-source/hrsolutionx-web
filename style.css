@@ -750,7 +750,7 @@ a {
 .about-visual {
     flex: 1;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 }
 
@@ -758,6 +758,7 @@ a {
     width: 100%;
     max-width: 400px;
     height: 500px;
+    margin-left: 42px;
     background: linear-gradient(135deg, #111111 0%, #2a2a2a 100%);
     position: relative;
     display: flex;
@@ -803,6 +804,13 @@ a {
 @media (max-width: 992px) {
     .about-container {
         flex-direction: column;
+    }
+    .about-visual {
+        justify-content: center;
+        width: 100%;
+    }
+    .visual-box {
+        margin-left: 0;
     }
 }
 
