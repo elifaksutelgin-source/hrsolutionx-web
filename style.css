@@ -705,6 +705,7 @@ a {
 
 .about-container {
     display: flex;
+    flex-direction: row-reverse;
     align-items: center;
     gap: 60px;
 }
