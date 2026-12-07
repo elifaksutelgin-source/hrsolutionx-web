@@ -1,0 +1,37 @@
+name: Verify HRSolutionX Instagram Connection
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hrsolutionx-instagram-automatic
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r instagram/worker-requirements.txt
+      - name: Verify account connection without uploading
+        env:
+          IG_USERNAME: ${{ secrets.IG_USERNAME }}
+          IG_PASSWORD: ${{ secrets.IG_PASSWORD }}
+          IG_SESSION: ${{ secrets.IG_SESSION }}
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          missing = [k for k in ('IG_USERNAME', 'IG_PASSWORD', 'IG_SESSION') if not os.getenv(k, '').strip()]
+          if missing:
+              print('Missing GitHub Actions secrets: ' + ', '.join(missing))
+              sys.exit(1)
+          PY
+          python3 instagram/publish.py --verify

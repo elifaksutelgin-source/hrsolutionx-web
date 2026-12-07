@@ -1,4 +1,4 @@
-name: Instagram Auto-Publish (HRSolutionX)
+name: HRSolutionX Instagram Auto-Publish
 
 on:
   schedule:
@@ -19,7 +19,7 @@ on:
         required: false
         default: ''
       dry_run:
-        description: 'Dry run (test without publishing)'
+        description: 'Dry run (test without uploading)'
         required: false
         default: false
         type: boolean
@@ -27,23 +27,27 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: hrsolutionx-instagram-automatic
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Publish Instagram post
+          cache: pip
+      - name: Install instagrapi worker dependencies
+        run: pip install -r instagram/worker-requirements.txt
+      - name: Publish next Instagram post
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          MEDIA_BASE_URL: ${{ secrets.MEDIA_BASE_URL || 'https://www.hrsolutionx.com/instagram/output' }}
+          IG_USERNAME: ${{ secrets.IG_USERNAME }}
+          IG_PASSWORD: ${{ secrets.IG_PASSWORD }}
+          IG_SESSION: ${{ secrets.IG_SESSION }}
         run: |
           LANG="${{ inputs.lang || 'tr' }}"
           POST_ID="${{ inputs.post_id }}"
@@ -56,7 +60,6 @@ jobs:
           else
             python3 instagram/publish.py --next --lang "$LANG" $DRY_FLAG
           fi
-
       - name: Save published queue state
         if: ${{ inputs.dry_run != true }}
         run: |

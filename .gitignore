@@ -1,5 +1,6 @@
 .DS_Store
 .env
 instagram/.env
+instagram/private-connection/
 __pycache__/
 *.pyc
