@@ -61,24 +61,23 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
     else:
         inputs += ["-f", "lavfi", "-t", f"{total_dur:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
 
-    # Build smooth subtle zoom-in + crossfade filter graph
+    # 100% zero-jitter rock-steady 1080x1920 frames with silky-smooth cinematic transitions
     filters = []
     for i, dur in enumerate(durs):
-        n_frames = int(round(dur * fps))
-        # Subtle 1.00 -> 1.045 Ken Burns zoom centered at 1080x1920
         filters.append(
-            f"[{i}:v]scale=1160:2062:force_original_aspect_ratio=increase,crop=1160:2062,"
-            f"zoompan=z='min(1.045,1+0.045*on/{n_frames})':d={n_frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps={fps},"
-            f"format=yuv420p,setsar=1[v{i}]"
+            f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+            f"fps={fps},format=yuv420p,setsar=1[v{i}]"
         )
 
-    # Chain xfade transitions
+    # Chain silky-smooth transitions (smoothleft + fade) with zero pixel wobble
+    transitions = ["fade", "smoothleft", "fade"]
     prev = "v0"
     offset = durs[0] - fade
     for i in range(1, len(frames)):
         out_lbl = f"xf{i}" if i < len(frames) - 1 else "vout"
+        tr = transitions[(i - 1) % len(transitions)]
         filters.append(
-            f"[{prev}][v{i}]xfade=transition=fade:duration={fade:.2f}:offset={offset:.2f}[{out_lbl}]"
+            f"[{prev}][v{i}]xfade=transition={tr}:duration={fade:.2f}:offset={offset:.2f}[{out_lbl}]"
         )
         prev = out_lbl
         if i < len(frames) - 1:
@@ -88,7 +87,7 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
     if has_music:
         filters.append(
             f"[{audio_idx}:a]atrim=0:{total_dur:.2f},afade=t=in:st=0:d=0.6,"
-            f"afade=t=out:st={max(0, total_dur - 1.0):.2f}:d=1.0,volume=0.35[aout]"
+            f"afade=t=out:st={max(0, total_dur - 1.2):.2f}:d=1.2,volume=0.85[aout]"
         )
     else:
         filters.append(f"[{audio_idx}:a]atrim=0:{total_dur:.2f}[aout]")

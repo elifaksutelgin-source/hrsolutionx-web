@@ -1158,13 +1158,17 @@ def main():
                         1920,
                         post_dir / "01_reel_cover.png",
                     )
-                    # Reel Scene Storyboards (1080x1920)
+                    # Reel Scene Storyboards (1080x1920) — use distinct per-scene backgrounds when provided
                     scenes = d.get("scenes", [])
+                    scene_bgs = post.get("scene_bgs", [])
                     for idx, scene in enumerate(scenes, start=1):
+                        s_bg_file = scene_bgs[idx - 1] if idx - 1 < len(scene_bgs) else post["bg"]
+                        s_bg_uri = file_to_data_uri(BG_DIR / s_bg_file)
+                        s_bg_pos = "46% 24%" if s_bg_file == "bg_room_front.jpg" else ("90% 22%" if s_bg_file == "bg_room_angled.jpg" else "center")
                         render_page(
                             page,
                             render_reel_scene_html(
-                                bg_uri, logo_uri, d["badge"], scene["step"], scene["heading"], scene["body"], handle, idx, len(scenes), bg_pos=bg_pos
+                                s_bg_uri, logo_uri, d["badge"], scene["step"], scene["heading"], scene["body"], handle, idx, len(scenes), bg_pos=s_bg_pos
                             ),
                             1080,
                             1920,

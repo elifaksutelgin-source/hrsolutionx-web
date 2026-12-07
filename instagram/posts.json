@@ -17,8 +17,13 @@
       "id": "01",
       "slug": "c-level-teklif-3-soru",
       "format": "reel",
-      "bg": "bg_room_front.jpg",
-      "bg_pos": "46% 24%",
+      "bg": "bg_bosphorus.png",
+      "bg_pos": "center",
+      "scene_bgs": [
+        "bg_executive.png",
+        "bg_architecture.png",
+        "bg_room_front.jpg"
+      ],
       "day": "Gün 1 / Day 1",
       "tr": {
         "badge": "EXECUTIVE SEARCH · 2026",
@@ -125,6 +130,11 @@
       "slug": "headhunter-linkedin-4-sinyal",
       "format": "reel",
       "bg": "bg_executive.png",
+      "scene_bgs": [
+        "bg_skyline.png",
+        "bg_boardroom.png",
+        "bg_architecture.png"
+      ],
       "day": "Gün 4 / Day 4",
       "tr": {
         "badge": "KARİYER İÇGÖRÜSÜ · 2026",
@@ -232,6 +242,11 @@
       "slug": "executive-search-vs-klasik-ise-alim",
       "format": "reel",
       "bg": "bg_architecture.png",
+      "scene_bgs": [
+        "bg_room_angled.jpg",
+        "bg_bosphorus.png",
+        "bg_executive.png"
+      ],
       "day": "Gün 7 / Day 7",
       "tr": {
         "badge": "EXECUTIVE SEARCH · 2026",
@@ -338,7 +353,12 @@
       "id": "07",
       "slug": "nda-gizlilik-neden-kritik",
       "format": "reel",
-      "bg": "bg_executive.png",
+      "bg": "bg_boardroom.png",
+      "scene_bgs": [
+        "bg_executive.png",
+        "bg_skyline.png",
+        "bg_room_front.jpg"
+      ],
       "day": "Gün 10 / Day 10",
       "tr": {
         "badge": "EXECUTIVE SEARCH · 2026",
@@ -446,6 +466,11 @@
       "format": "reel",
       "bg": "bg_room_angled.jpg",
       "bg_pos": "90% 22%",
+      "scene_bgs": [
+        "bg_bosphorus.png",
+        "bg_architecture.png",
+        "bg_boardroom.png"
+      ],
       "day": "Gün 13 / Day 13",
       "tr": {
         "badge": "LİDERLİK & YK · 2026",
@@ -501,6 +526,11 @@
       "slug": "kuresel-yetenek-havuzu-davet",
       "format": "reel",
       "bg": "bg_skyline.png",
+      "scene_bgs": [
+        "bg_room_front.jpg",
+        "bg_bosphorus.png",
+        "bg_executive.png"
+      ],
       "day": "Gün 14 / Day 14",
       "tr": {
         "badge": "YETENEK HAVUZU · 2026",
