@@ -1,0 +1,31 @@
+{
+  "published": [
+    {
+      "id": "04",
+      "lang": "tr",
+      "format": "carousel",
+      "title": "Geleceğin Yönetim Kurulu: 2026 Liderlik Profili",
+      "account": "hrsolutionx",
+      "media_id": "DgpWL57iI_r",
+      "published_at": "2026-12-07T11:45:00+00:00"
+    },
+    {
+      "id": "02",
+      "lang": "tr",
+      "format": "carousel",
+      "title": "2026 Yetenek Savaşları: En İyi Lideri Çekmenin Kısa Rehberi",
+      "account": "hrsolutionx",
+      "media_id": "DgpWWK2iPU3",
+      "published_at": "2026-12-07T11:47:00+00:00"
+    },
+    {
+      "id": "01",
+      "lang": "tr",
+      "format": "reel",
+      "title": "Bir C-Level Teklifini Kabul Etmeden Önce Sormanız Gereken 3 Soru",
+      "account": "hrsolutionx",
+      "media_id": "DgpXEb-g8Ib",
+      "published_at": "2026-12-07T11:50:00+00:00"
+    }
+  ]
+}
