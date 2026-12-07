@@ -1549,7 +1549,7 @@ html[lang="en"] .service-detail h1 { overflow-wrap: break-word; }
 .hero::before {
     content: '';
     position: absolute;
-    top: -75px;
+    top: -38px;
     left: 0;
     width: 68%;
     height: 100%;
