@@ -1,0 +1,10 @@
+# Development, media generation & OS artifacts excluded from Vercel deployment
+.DS_Store
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+*.py
+instagram/
+profile_avatar_light.png
