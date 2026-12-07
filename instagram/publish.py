@@ -56,19 +56,26 @@ def connect_instagram():
     password = os.getenv("IG_PASSWORD", "").strip()
     session_raw = os.getenv("IG_SESSION", "").strip()
 
-    if not username or not password:
-        raise RuntimeError("Missing IG_USERNAME or IG_PASSWORD environment variable.")
+    if not username or (not password and not session_raw):
+        raise RuntimeError("Missing IG_USERNAME and IG_SESSION/IG_PASSWORD environment variables.")
 
     from instagrapi import Client
 
     client = Client()
+    client.delay_range = [1, 3]
+    sessionid = ""
     if session_raw:
         settings = json.loads(session_raw)
         if not isinstance(settings, dict):
             raise ValueError("Invalid IG_SESSION JSON format.")
         client.set_settings(settings)
+        sessionid = (settings.get("authorization_data") or {}).get("sessionid", "")
 
-    client.login(username, password)
+    if sessionid:
+        client.login_by_sessionid(sessionid)
+    else:
+        client.login(username, password)
+
     actual = client.account_info().username.lower()
     if actual != username.lower():
         raise RuntimeError(f"Instagram account mismatch: expected @{username}, got @{actual}")
