@@ -1539,3 +1539,41 @@ html[lang="en"] .service-detail h1 { overflow-wrap: break-word; }
         padding: 60px 0;
     }
 }
+
+
+/* ========== HERO LEFT BACKGROUND IMAGE (SOFT FADE TOWARD ROTATING X) ========== */
+.hero {
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 65%;
+    height: 100%;
+    background-image: url('/assets/images/hero-hr-bg.jpg');
+    background-size: cover;
+    background-position: left center;
+    opacity: 0.22;
+    -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.18) 80%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.18) 80%, rgba(0, 0, 0, 0) 100%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hero-layout {
+    position: relative;
+    z-index: 2;
+}
+
+@media (max-width: 1024px) {
+    .hero::before {
+        width: 100%;
+        opacity: 0.16;
+        background-position: center top;
+        -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.45) 55%, rgba(0, 0, 0, 0) 100%);
+        mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.45) 55%, rgba(0, 0, 0, 0) 100%);
+    }
+}
