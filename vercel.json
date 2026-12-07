@@ -38,6 +38,16 @@
       "permanent": true
     },
     {
+      "source": "/rehber-aile-sirketlerinde-profesyonellesme.html",
+      "destination": "/rehber-aile-sirketlerinde-profesyonellesme",
+      "permanent": true
+    },
+    {
+      "source": "/rehber-executive-search-sureci.html",
+      "destination": "/rehber-executive-search-sureci",
+      "permanent": true
+    },
+    {
       "source": "/ust-duzey-yonetici-secimi.html",
       "destination": "/ust-duzey-yonetici-secimi",
       "permanent": true
