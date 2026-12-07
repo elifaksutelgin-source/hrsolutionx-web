@@ -1,0 +1,555 @@
+{
+  "brand": {
+    "name": "HRSolutionX",
+    "handle": "@hrsolutionx",
+    "website": "hrsolutionx.com",
+    "colors": {
+      "dark": "#111111",
+      "teal": "#1B5B63",
+      "teal_light": "#70AFB5",
+      "white": "#FFFFFF",
+      "text_dark": "#1A1A1A",
+      "text_muted": "#555555"
+    }
+  },
+  "posts": [
+    {
+      "id": "01",
+      "slug": "c-level-teklif-3-soru",
+      "format": "reel",
+      "bg": "bg_room_front.jpg",
+      "bg_pos": "46% 24%",
+      "day": "Gün 1 / Day 1",
+      "tr": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "Bir C-Level Teklifini Kabul Etmeden Önce Sormanız Gereken 3 Soru",
+        "subtitle": "Ünvan ve paket tek başına yetmez. İlk 180 günü belirleyen 3 kritik sinyal.",
+        "cta": "REELS · KAYDET →",
+        "scenes": [
+          {
+            "step": "01 · KARAR ÖZERKLİĞİ",
+            "heading": "Gerçek yetki sınırınız nerede başlıyor?",
+            "body": "Üst düzey transferlerin ilk yılda tıkanmasının en yaygın nedeni bütçe değil, yönetim kurulu ile netleşmemiş karar alanıdır."
+          },
+          {
+            "step": "02 · 180 GÜNLÜK BAŞARI",
+            "heading": "Başarı 6. ayda hangi metrikle ölçülecek?",
+            "body": "İmza öncesinde ilk iki çeyreğin somut çıktıları yazılı olarak hizalanmadığında beklenti farkı kaçınılmaz olur."
+          },
+          {
+            "step": "03 · YÖNETİM KURULU UYUMU",
+            "heading": "Dönüşüm iştahı gerçekten var mı?",
+            "body": "Şirketin değişim söylemi ile yönetim kurulunun risk iştahı arasındaki makası mutlaka önceden test edin."
+          }
+        ],
+        "caption": "Bir C-Level Teklifini Kabul Etmeden Önce Sormanız Gereken 3 Soru ✨\n\n📍 Üst düzey yönetici transferlerinde odak genellikle finansal pakettedir. Oysa ilk 180 günde başarıyı belirleyen asıl faktör karar özerkliği ve yönetim kurulu hizalanmasıdır.\n\n💡 İpucu: Teklif aşamasında yalnızca görevin tanımını değil, ilk 6 ayda masada olacak 3 kritik karar yetkisini de netleştirin.\n\n📌 Kaydet & biodaki bağlantıdan HRSolutionX Yetenek Havuzu'na gizlilik (NDA) güvencesiyle katılın (@hrsolutionx).\n\nSizce C-Level bir teklifte en kritik kriter finansal paket mi, karar özerkliği mi? Yorumda PAKET veya ÖZERKLİK yazın 👇\n\n#ExecutiveSearch #CLevel #YoneticiSecimi #Liderlik #HRSolutionX"
+      },
+      "en": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "3 Questions to Ask Before Accepting a C-Level Offer",
+        "subtitle": "Title and compensation are never enough. The 3 signals that define your first 180 days.",
+        "cta": "REEL · SAVE THIS →",
+        "scenes": [
+          {
+            "step": "01 · DECISION AUTONOMY",
+            "heading": "Where does your real mandate begin?",
+            "body": "Most executive transitions stall in year one not from lack of budget, but from an undefined decision boundary with the board."
+          },
+          {
+            "step": "02 · 180-DAY METRICS",
+            "heading": "How will success be measured at month six?",
+            "body": "If concrete deliverables for the first two quarters are not aligned before signing, expectation gaps are almost guaranteed."
+          },
+          {
+            "step": "03 · BOARD APPETITE",
+            "heading": "Is the board truly ready for transformation?",
+            "body": "Always test the gap between what a company says it wants to change and the board's actual risk tolerance."
+          }
+        ],
+        "caption": "3 Questions to Ask Before Accepting a C-Level Offer ✨\n\n📍 In executive transitions, compensation gets all the attention. Yet what determines your first 180 days is decision autonomy and board alignment.\n\n💡 Tip: Before signing, clarify not only your scope, but the 3 critical decisions you will own in your first six months.\n\n📌 Watch to the end & save — join the confidential HRSolutionX Executive Talent Pool via our bio (@hrsolutionx).\n\nWhat matters more in a C-Level offer: compensation or autonomy? Comment COMP or AUTONOMY 👇\n\n#ExecutiveSearch #CLevelLeadership #Headhunting #BoardAdvisory #HRSolutionX"
+      }
+    },
+    {
+      "id": "02",
+      "slug": "yetenek-savaslari-2026-rehberi",
+      "format": "carousel",
+      "bg": "bg_skyline.png",
+      "day": "Gün 2 / Day 2",
+      "tr": {
+        "badge": "STRATEJİK İK · 2026",
+        "title": "2026 Yetenek Savaşları: En İyi Lideri Çekmenin Kısa Rehberi",
+        "subtitle": "Üst düzey liderlerin çoğu açık ilanlara başvurmaz. Peki onları ne harekete geçirir?",
+        "cta": "İPUÇLARI İÇİN KAYDIR →",
+        "slide2": {
+          "step": "01 · NEDEN DEĞİŞTİ?",
+          "heading": "Açık İlanlar Neden Yetmiyor?",
+          "body": "Küresel yetenek pazarında kanıtlanmış C-Level ve direktör seviyesindeki liderlerin büyük bölümü pasif adaydır. Onlara ulaşmak ilan yayınlamakla değil, doğrudan ve gizli pazar haritalamasıyla mümkündür."
+        },
+        "slide3": {
+          "step": "02 · İÇERİDEN İPUCU",
+          "heading": "İşveren Değeri Önerisi (EVP)",
+          "body": "Rekabetçi maaş artık sadece giriş biletidir. Üst düzey liderleri ikna eden üç unsur: stratejik etki alanı, güçlü kurumsal itibar ve şeffaf yönetim kurulu kültürüdür."
+        },
+        "slide4": {
+          "heading": "2026 İK Stratejiniz İçin Kaydedin",
+          "body": "Küresel Yetenek Savaşları analizimizin tamamı ve gizli yönetici arama metodolojimiz web sitemizde.",
+          "button": "Link Bioda · hrsolutionx.com"
+        },
+        "caption": "2026 Yetenek Savaşları: En İyi Lideri Çekmenin Kısa Rehberi ✨\n\n📍 Üst düzey yöneticilerin büyük çoğunluğu aktif iş aramıyor. Klasik ilan süreçleriyle doğru lidere ulaşmak her geçen yıl daha zor hale geliyor.\n\n💡 İpucu: Adayla kurulan ilk temas bir pozisyon özeti değil, kurumun 3 yıllık stratejik hikayesi olmalıdır.\n\n📌 Kaydırın ve kaydedin — Yetenek Savaşları analizimizin tamamı biodaki bağlantıda (@hrsolutionx).\n\nŞirketinizde üst düzey pozisyonlar için ilan mı, headhunting mi daha etkili oluyor? Yorumda paylaşın 👇\n\n#YetenekSavaslari #ExecutiveSearch #IKStratejisi #HeadhunterTurkiye #HRSolutionX"
+      },
+      "en": {
+        "badge": "STRATEGIC HR · 2026",
+        "title": "The 2026 Talent Wars: Quick Guide to Attracting Top Leaders",
+        "subtitle": "Most top executives never apply to job boards. Here is what actually moves them.",
+        "cta": "SWIPE FOR TIPS →",
+        "slide2": {
+          "step": "01 · WHY IT MATTERS",
+          "heading": "Why Job Boards Fall Short",
+          "body": "In today's global market, the vast majority of proven C-Level and director-level leaders are passive talent. Reaching them requires confidential market mapping, not public postings."
+        },
+        "slide3": {
+          "step": "02 · INSIDER TIP",
+          "heading": "Build a True Executive EVP",
+          "body": "Competitive pay is merely the entry ticket. What persuades top-tier leaders is strategic mandate, institutional credibility, and transparent board governance."
+        },
+        "slide4": {
+          "heading": "Save This for Your 2026 Hiring Plan",
+          "body": "Read our full Global Talent Wars analysis and confidential executive search methodology online.",
+          "button": "Link in Bio · hrsolutionx.com"
+        },
+        "caption": "The 2026 Talent Wars: Quick Guide to Attracting Top Leaders ✨\n\n📍 Most high-impact executives are not browsing job boards. Relying on reactive postings makes landing transformative leaders harder every year.\n\n💡 Tip: Your first outreach should never read like a job spec—lead with your company's 3-year strategic inflection point.\n\n📌 Swipe through & save — read our full Talent Wars report in our bio (@hrsolutionx).\n\nAre your senior roles filled faster through job boards or executive search? Comment below 👇\n\n#TalentWars #ExecutiveSearch #StrategicHR #LeadershipHiring #HRSolutionX"
+      }
+    },
+    {
+      "id": "03",
+      "slug": "headhunter-linkedin-4-sinyal",
+      "format": "reel",
+      "bg": "bg_executive.png",
+      "day": "Gün 4 / Day 4",
+      "tr": {
+        "badge": "KARİYER İÇGÖRÜSÜ · 2026",
+        "title": "Headhunter'ların LinkedIn'de İlk Baktığı 4 Sinyal",
+        "subtitle": "Gizli C-Level aramalarında kısa listeye giren profilleri ayıran detaylar.",
+        "cta": "REELS · KAYDET →",
+        "scenes": [
+          {
+            "step": "01 · ÖLÇEKLENEBİLİR ETKİ",
+            "heading": "Görev tanımı değil, yarattığınız ölçek",
+            "body": "Kaç kişilik ekip, hangi P&L büyüklüğü veya hangi dönüşüm projesini yönettiğiniz ilk 10 saniyede okunabilmeli."
+          },
+          {
+            "step": "02 · SEKTÖR DERİNLİĞİ",
+            "heading": "Kariyer çizginizdeki stratejik tutarlılık",
+            "body": "Geçiş yaptığınız rollerin arkasındaki büyüme ve sorumluluk artışı hikayesi net görünmeli."
+          },
+          {
+            "step": "03 · DİJİTAL İTİBAR",
+            "heading": "Sektörel görünürlük ve referans izi",
+            "body": "Sadece aktif olmak değil; uzmanlık alanınızda tutarlı bir liderlik perspektifi sunmak fark yaratır."
+          }
+        ],
+        "caption": "Headhunter'ların LinkedIn'de İlk Baktığı 4 Sinyal ✨\n\n📍 Gizli yönetici aramalarında bir profilin incelenme süresi ortalama 20 saniyenin altındadır.\n\n💡 İpucu: Deneyim bölümünüzü 'sorumluluklar listesi' olarak değil, 'ölçülebilir iş çıktıları' olarak kurgulayın.\n\n📌 Kaydet & üst düzey kariyer fırsatları için biodaki Yetenek Havuzu'na NDA güvencesiyle kaydolun (@hrsolutionx).\n\nLinkedIn profilinizi en son ne zaman güncellediniz? Yorumda yazın 👇\n\n#KariyerYonetimi #Headhunter #LinkedInIpuclari #CLevelKariyer #HRSolutionX"
+      },
+      "en": {
+        "badge": "CAREER INSIGHT · 2026",
+        "title": "4 Signals Headhunters Look For First on LinkedIn",
+        "subtitle": "What separates profiles that make confidential C-Level shortlists from the rest.",
+        "cta": "REEL · SAVE THIS →",
+        "scenes": [
+          {
+            "step": "01 · MEASURABLE SCALE",
+            "heading": "Show impact scope, not job descriptions",
+            "body": "Team size, P&L ownership, regional reach, or transformation outcomes should be clear within 10 seconds."
+          },
+          {
+            "step": "02 · PROGRESSION ARC",
+            "heading": "Clear upward mandate across roles",
+            "body": "Executive recruiters look for a coherent story of expanding complexity, not just lateral title changes."
+          },
+          {
+            "step": "03 · EXECUTIVE PRESENCE",
+            "heading": "Credible industry voice and footprint",
+            "body": "You do not need to post daily—concise, sharp perspective in your domain signals boardroom readiness."
+          }
+        ],
+        "caption": "4 Signals Headhunters Look For First on LinkedIn ✨\n\n📍 In confidential executive searches, a recruiter's initial profile scan takes under 20 seconds.\n\n💡 Tip: Rewrite your experience bullets from 'responsible for' to measurable commercial and organizational outcomes.\n\n📌 Save this & join our confidential Executive Talent Pool via our bio (@hrsolutionx).\n\nWhen did you last update your executive profile? Let us know below 👇\n\n#ExecutiveCareer #HeadhunterTips #LinkedInStrategy #CLevel #HRSolutionX"
+      }
+    },
+    {
+      "id": "04",
+      "slug": "yonetim-kurulu-2026-profili",
+      "format": "carousel",
+      "bg": "bg_room_angled.jpg",
+      "bg_pos": "90% 22%",
+      "day": "Gün 5 / Day 5",
+      "tr": {
+        "badge": "LİDERLİK & YK · 2026",
+        "title": "Geleceğin Yönetim Kurulu: 2026 Liderlik Profili",
+        "subtitle": "Finans ve hukuk bilgisi artık temel seviye. Yeni nesil yönetim kurulları ne arıyor?",
+        "cta": "RAPORU KAYDIR →",
+        "slide2": {
+          "step": "01 · YENİ YETKİNLİKLER",
+          "heading": "Klasik Profilin Ötesi",
+          "body": "2026 yönetim kurullarında jeopolitik risk yönetimi, yapay zekâ ve siber yönetişim vizyonu ile ESG uyumu artık kritik karar kriterleri arasında."
+        },
+        "slide3": {
+          "step": "02 · İÇERİDEN İPUCU",
+          "heading": "Bağımsız Üye Etkisi",
+          "body": "Sektör dışından gelen bağımsız yönetim kurulu üyeleri, kör noktaları azaltarak stratejik karar alma hızını ve kurumsal dayanıklılığı doğrudan yükseltir."
+        },
+        "slide4": {
+          "heading": "2026 Yönetim Kurulu Raporu",
+          "body": "Yönetim kurulu yapılanması ve yeni nesil liderlik trendleri raporumuzun tamamına web sitemizden ulaşın.",
+          "button": "Link Bioda · hrsolutionx.com"
+        },
+        "caption": "Geleceğin Yönetim Kurulu: 2026 Liderlik Profili ✨\n\n📍 Yönetim kurulları artık sadece denetim masası değil; dönüşümün ve dayanıklılığın stratejik merkezi.\n\n💡 İpucu: Yönetim kurulu kompozisyonunu değerlendirirken mevcut sektör deneyimini değil, önümüzdeki 5 yılın risk haritasını baz alın.\n\n📌 Kaydırın ve kaydedin — 2026 Yönetim Kurulu Raporumuzun tamamı bioda (@hrsolutionx).\n\nSizce 2026'da yönetim kurullarının en kritik gündemi ne: Yapay Zekâ mı, Yetenek mi? Yorumda yazın 👇\n\n#YonetimKurulu #BoardAdvisory #KurumsalYonetim #Liderlik2026 #HRSolutionX"
+      },
+      "en": {
+        "badge": "BOARD ADVISORY · 2026",
+        "title": "The 2026 Boardroom: Next-Generation Leadership Profile",
+        "subtitle": "Finance and legal expertise are now baseline. What modern boards actually seek.",
+        "cta": "SWIPE FOR REPORT →",
+        "slide2": {
+          "step": "01 · NEW MANDATES",
+          "heading": "Beyond Traditional Credentials",
+          "body": "In 2026 boardrooms, geopolitical risk fluency, AI & cyber governance, and ESG accountability have moved from optional to decisive criteria."
+        },
+        "slide3": {
+          "step": "02 · INSIDER TIP",
+          "heading": "The Independent Director Edge",
+          "body": "Independent board members from adjacent industries challenge groupthink and materially strengthen strategic resilience during volatility."
+        },
+        "slide4": {
+          "heading": "Read the 2026 Boardroom Report",
+          "body": "Explore our complete executive search market insights on boardroom governance and C-Level trends.",
+          "button": "Link in Bio · hrsolutionx.com"
+        },
+        "caption": "The 2026 Boardroom: Next-Generation Leadership Profile ✨\n\n📍 Boards are no longer passive oversight committees—they are the strategic engine of transformation and resilience.\n\n💡 Tip: Audit your board composition against your next 5-year risk map, not your past 10-year playbook.\n\n📌 Swipe through & save — read our full 2026 Boardroom Report in our bio (@hrsolutionx).\n\nWhat is the #1 boardroom priority in 2026: AI governance or executive talent? Comment below 👇\n\n#BoardAdvisory #CorporateGovernance #CLevelTrends #Leadership2026 #HRSolutionX"
+      }
+    },
+    {
+      "id": "05",
+      "slug": "executive-search-vs-klasik-ise-alim",
+      "format": "reel",
+      "bg": "bg_architecture.png",
+      "day": "Gün 7 / Day 7",
+      "tr": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "Executive Search ile Klasik İşe Alım Arasındaki 3 Kritik Fark",
+        "subtitle": "Kritik liderlik rollerinde yanlış metodoloji kuruma aylara mal olabilir.",
+        "cta": "REELS · KAYDET →",
+        "scenes": [
+          {
+            "step": "01 · ADAY EVRENİ",
+            "heading": "Başvuranlar değil, pazarın tamamı",
+            "body": "Klasik süreç yalnızca aktif iş arayanlara ulaşır. Executive Search ise tüm hedef pazarı gizlice haritalar."
+          },
+          {
+            "step": "02 · MUTLAK GİZLİLİK",
+            "heading": "Çift taraflı NDA güvencesi",
+            "body": "Hem kurumun stratejik hamlesi hem de adayın mevcut pozisyonu yazılı onay olmadan asla paylaşılmaz."
+          },
+          {
+            "step": "03 · DEĞERLENDİRME",
+            "heading": "Özgeçmiş değil, liderlik uyumu",
+            "body": "Sadece teknik geçmiş değil; kurum kültürü, kriz yönetimi ve yönetim kurulu uyumu derinlemesine analiz edilir."
+          }
+        ],
+        "caption": "Executive Search ile Klasik İşe Alım Arasındaki 3 Kritik Fark ✨\n\n📍 Bir C-Level veya Genel Müdür atamasında yanlış tercih yalnızca zaman değil, stratejik ivme kaybıdır.\n\n💡 İpucu: Pazar haritalamasından ilk kısa listeye (shortlist) doğru yapılandırılmış bir Executive Search süreci ortalama 2–4 hafta sürer.\n\n📌 Kaydet & butik yönetici arama süreçlerimiz hakkında bilgi almak için biodaki bağlantıyı ziyaret edin (@hrsolutionx).\n\nKurumunuzda kritik rollerde gizli arama (headhunting) sürecini hiç deneyimlediniz mi? EVET veya HAYIR 👇\n\n#ExecutiveSearch #YoneticiArama #Headhunter #KurumsalIK #HRSolutionX"
+      },
+      "en": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "3 Critical Differences Between Executive Search and Recruitment",
+        "subtitle": "Using the wrong hiring model for a C-Level role costs more than time.",
+        "cta": "REEL · SAVE THIS →",
+        "scenes": [
+          {
+            "step": "01 · TALENT UNIVERSE",
+            "heading": "The entire market, not just applicants",
+            "body": "Traditional recruitment filters active applicants. Executive search confidentially maps the entire target market."
+          },
+          {
+            "step": "02 · STRICT CONFIDENTIALITY",
+            "heading": "Mutual NDA protection at every step",
+            "body": "Both the client's strategic move and the candidate's current role remain protected without explicit written consent."
+          },
+          {
+            "step": "03 · DEEP ASSESSMENT",
+            "heading": "Leadership fit beyond the resume",
+            "body": "Evaluation centers on cultural alignment, crisis composure, and boardroom chemistry—not just past titles."
+          }
+        ],
+        "caption": "3 Critical Differences Between Executive Search and Recruitment ✨\n\n📍 A mis-hire at the C-Level costs far more than recruitment fees—it stalls strategic momentum.\n\n💡 Tip: A disciplined executive search delivers a calibrated market map and initial shortlist in 2 to 4 weeks.\n\n📌 Save this & explore our boutique search methodology via our bio (@hrsolutionx).\n\nHave you ever run a confidential executive search? Comment YES or NO 👇\n\n#ExecutiveSearch #CLevelRecruitment #Headhunting #TalentAdvisory #HRSolutionX"
+      }
+    },
+    {
+      "id": "06",
+      "slug": "kurumsal-ceviklik-ik-rolu",
+      "format": "carousel",
+      "bg": "bg_room_front.jpg",
+      "bg_pos": "46% 24%",
+      "day": "Gün 9 / Day 9",
+      "tr": {
+        "badge": "STRATEJİK İK · 2026",
+        "title": "Kurumsal Çeviklikte İK'nın Dönüştürücü Rolü",
+        "subtitle": "Hantal yıllık süreçlerden hızlı ve tutarlı organizasyonlara geçiş rehberi.",
+        "cta": "İPUÇLARI İÇİN KAYDIR →",
+        "slide2": {
+          "step": "01 · NEDEN ÖNEMLİ?",
+          "heading": "Çevik İK Nedir?",
+          "body": "Yıllık performans bürokrasisi yerine hızlı geribildirim döngüleri, çapraz fonksiyonel takımlar ve iş çıktısı odaklı esnek yapı kurmaktır."
+        },
+        "slide3": {
+          "step": "02 · İÇERİDEN İPUCU",
+          "heading": "Önce Karar Hızını Ölçün",
+          "body": "Organizasyonel dönüşüme unvanları değiştirerek değil, kritik bir kararın kaç onay kademesinden geçtiğini sadeleştirerek başlayın."
+        },
+        "slide4": {
+          "heading": "Organizasyonel Dönüşüm Rehberi",
+          "body": "Kurumsal Çeviklik makalemizin tamamı ve İK yapılanması çözümlerimiz web sitemizde.",
+          "button": "Link Bioda · hrsolutionx.com"
+        },
+        "caption": "Kurumsal Çeviklikte İK'nın Dönüştürücü Rolü ✨\n\n📍 Pazar koşulları çeyrekler içinde değişirken, yılda bir kez güncellenen İK sistemleri kurumları yavaşlatıyor.\n\n💡 İpucu: Çeviklik bir teknoloji projesi değil, liderlik ve karar alma kültürü tasarımıdır.\n\n📌 Kaydırın ve kaydedin — Kurumsal Çeviklik makalemizin tamamı biodaki bağlantıda (@hrsolutionx).\n\nSizce şirketlerde çevikliğin önündeki en büyük engel hiyerarşi mi, alışkanlıklar mı? Yorumda paylaşın 👇\n\n#KurumsalCeviklik #OrganizasyonelDonusum #IKYapilanmasi #AgileHR #HRSolutionX"
+      },
+      "en": {
+        "badge": "STRATEGIC HR · 2026",
+        "title": "HR's Transformative Role in Organizational Agility",
+        "subtitle": "Moving from slow annual bureaucracy to resilient, high-velocity teams.",
+        "cta": "SWIPE FOR TIPS →",
+        "slide2": {
+          "step": "01 · WHY IT MATTERS",
+          "heading": "What Agile HR Really Means",
+          "body": "Replacing rigid annual review cycles with rapid feedback loops, cross-functional teams, and outcome-driven operating models."
+        },
+        "slide3": {
+          "step": "02 · INSIDER TIP",
+          "heading": "Audit Decision Velocity First",
+          "body": "Do not start transformation by redrawing org charts—start by counting how many approval layers slow down one key decision."
+        },
+        "slide4": {
+          "heading": "Save This Transformation Playbook",
+          "body": "Read our full article on Organizational Agility and Strategic HR Structuring on our website.",
+          "button": "Link in Bio · hrsolutionx.com"
+        },
+        "caption": "HR's Transformative Role in Organizational Agility ✨\n\n📍 When markets shift within quarters, once-a-year HR processes quietly hold organizations back.\n\n💡 Tip: Agility is not a software rollout—it is a leadership and decision-making design choice.\n\n📌 Swipe through & save — read our full Organizational Agility article in our bio (@hrsolutionx).\n\nWhat blocks agility more in large companies: hierarchy or habits? Comment below 👇\n\n#OrganizationalAgility #AgileHR #HRTransformation #Leadership #HRSolutionX"
+      }
+    },
+    {
+      "id": "07",
+      "slug": "nda-gizlilik-neden-kritik",
+      "format": "reel",
+      "bg": "bg_executive.png",
+      "day": "Gün 10 / Day 10",
+      "tr": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "Gizli Yönetici Aramalarında NDA Neden Hayati Önem Taşır?",
+        "subtitle": "Üst düzey kariyerlerde güven bir kez zedelenirse telafisi yoktur.",
+        "cta": "REELS · KAYDET →",
+        "scenes": [
+          {
+            "step": "01 · ADAY GÜVENLİĞİ",
+            "heading": "Mevcut pozisyonunuz tam koruma altında",
+            "body": "Adayın açık ve yazılı onayı alınmadan profili hiçbir üçüncü tarafla veya kurumla paylaşılmaz."
+          },
+          {
+            "step": "02 · KURUMSAL İTİBAR",
+            "heading": "Stratejik değişimler sessiz yönetilir",
+            "body": "Özellikle mevcut bir liderin değişim sürecinde bilgi sızıntısı hem ekip moralini hem piyasa algısını etkiler."
+          },
+          {
+            "step": "03 · BUTİK SÜREÇ",
+            "heading": "Doğru eşleşme güvenle başlar",
+            "body": "HRSolutionX'te tüm Executive Search ve Yetenek Havuzu süreçleri mutlak NDA standartlarıyla yürütülür."
+          }
+        ],
+        "caption": "Gizli Yönetici Aramalarında NDA Neden Hayati Önem Taşır? ✨\n\n📍 Üst düzey bir yöneticinin yeni fırsatları değerlendirebilmesi için ilk koşul mutlak gizliliktir.\n\n💡 İpucu: Bir danışmanla profilinizi paylaşmadan önce verilerinizin hangi aşamada ve kimin onayıyla paylaşılacağını mutlaka sorun.\n\n📌 Kaydet & NDA güvenceli Yetenek Havuzumuza katılmak için biodaki bağlantıyı kullanın (@hrsolutionx).\n\nÜst düzey süreçlerde gizlilik sizin için 1 numaralı kriter mi? EVET veya HAYIR 👇\n\n#NDA #GizliArama #ExecutiveSearch #CLevel #HRSolutionX"
+      },
+      "en": {
+        "badge": "EXECUTIVE SEARCH · 2026",
+        "title": "Why Strict NDA Is Non-Negotiable in Executive Search",
+        "subtitle": "At the C-Level, trust is the foundation—once broken, it cannot be rebuilt.",
+        "cta": "REEL · SAVE THIS →",
+        "scenes": [
+          {
+            "step": "01 · CANDIDATE PROTECTION",
+            "heading": "Your current role stays strictly protected",
+            "body": "No profile is ever shared with a client or third party without the candidate's explicit written consent."
+          },
+          {
+            "step": "02 · MARKET SENSITIVITY",
+            "heading": "Quiet execution protects enterprise value",
+            "body": "During sensitive leadership transitions, discretion safeguards team morale, investor confidence, and brand reputation."
+          },
+          {
+            "step": "03 · BOUTIQUE STANDARD",
+            "heading": "Great placements begin with trust",
+            "body": "Every HRSolutionX search and Talent Pool submission operates under strict mutual confidentiality."
+          }
+        ],
+        "caption": "Why Strict NDA Is Non-Negotiable in Executive Search ✨\n\n📍 Before any top executive considers a new mandate, absolute discretion must be guaranteed.\n\n💡 Tip: Always ask any search partner exactly when—and with whose written consent—your profile will be shared.\n\n📌 Save this & join our NDA-protected Executive Talent Pool in our bio (@hrsolutionx).\n\nIs confidentiality your #1 requirement in a senior search? Comment YES or NO 👇\n\n#ConfidentialSearch #ExecutiveSearch #CLevelAdvisory #NDA #HRSolutionX"
+      }
+    },
+    {
+      "id": "08",
+      "slug": "kurumsal-ik-yapilanmasi-5-temel",
+      "format": "carousel",
+      "bg": "bg_architecture.png",
+      "day": "Gün 11 / Day 11",
+      "tr": {
+        "badge": "STRATEJİK İK · 2026",
+        "title": "Büyüyen Şirketler İçin Kurumsal İK Yapılanması Rehberi",
+        "subtitle": "Operasyonel İK'dan stratejik iş ortaklığına geçişin temel taşları.",
+        "cta": "İPUÇLARI İÇİN KAYDIR →",
+        "slide2": {
+          "step": "01 · TEMEL MİMARİ",
+          "heading": "Büyüme Neden Yapı İster?",
+          "body": "Hızlı büyüyen şirketlerde rol tanımları, ücret politikaları ve yetkinlik matrisleri netleşmediğinde liderler strateji yerine kriz yönetmeye başlar."
+        },
+        "slide3": {
+          "step": "02 · İÇERİDEN İPUCU",
+          "heading": "Önce Kritik Rolleri Haritalayın",
+          "body": "Tüm şirketi aynı anda dönüştürmeye çalışmak yerine, gelire ve operasyona en yüksek etkiyi yapan ilk 15 kritik rolün yedekleme planıyla başlayın."
+        },
+        "slide4": {
+          "heading": "Kurumsal İK Yapılanması",
+          "body": "Üretim, teknoloji, enerji ve limancılık şirketleri için uçtan uca İK yapılanması çözümlerimiz web sitemizde.",
+          "button": "Link Bioda · hrsolutionx.com"
+        },
+        "caption": "Büyüyen Şirketler İçin Kurumsal İK Yapılanması Rehberi ✨\n\n📍 Şirket ölçeklenirken İK yalnızca özlük ve bordro fonksiyonunda kalırsa büyüme sürdürülebilir olmaz.\n\n💡 İpucu: Performans sistemini kurmadan önce rol beklentilerini ve liderlik yetkinliklerini sade, ölçülebilir bir çerçeveye oturtun.\n\n📌 Kaydırın ve kaydedin — Kurumsal İK Yapılanması hizmetlerimiz biodaki bağlantıda (@hrsolutionx).\n\nŞirketinizde İK bugün daha çok operasyonel mi, stratejik mi konumlanıyor? Yorumda yazın 👇\n\n#KurumsalIK #IKYapilanmasi #PerformansYonetimi #StratejikIK #HRSolutionX"
+      },
+      "en": {
+        "badge": "STRATEGIC HR · 2026",
+        "title": "Corporate HR Structuring Guide for Scaling Companies",
+        "subtitle": "Essential foundations for shifting from operational HR to strategic partnership.",
+        "cta": "SWIPE FOR TIPS →",
+        "slide2": {
+          "step": "01 · CORE ARCHITECTURE",
+          "heading": "Why Growth Demands Structure",
+          "body": "Without clear role clarity, compensation bands, and competency frameworks, fast-growing leaders spend more time firefighting than scaling."
+        },
+        "slide3": {
+          "step": "02 · INSIDER TIP",
+          "heading": "Map Critical Roles First",
+          "body": "Instead of overhauling everything at once, start with succession and performance clarity for the top 15 roles driving enterprise value."
+        },
+        "slide4": {
+          "heading": "Save This HR Structuring Guide",
+          "body": "Discover our end-to-end Corporate HR Structuring advisory for industrial, tech, energy, and maritime groups.",
+          "button": "Link in Bio · hrsolutionx.com"
+        },
+        "caption": "Corporate HR Structuring Guide for Scaling Companies ✨\n\n📍 When a company scales rapidly but HR stays purely administrative, growth quickly becomes fragile.\n\n💡 Tip: Before launching a new performance review tool, lock in simple, measurable role expectations and leadership competencies.\n\n📌 Swipe through & save — explore our Corporate HR Structuring practice in our bio (@hrsolutionx).\n\nIs HR positioned as operational or strategic in your organization today? Comment below 👇\n\n#HRStructuring #StrategicHR #PeopleOperations #ScalingUp #HRSolutionX"
+      }
+    },
+    {
+      "id": "09",
+      "slug": "yonetim-kurulu-yanlis-ceo-kriterleri",
+      "format": "reel",
+      "bg": "bg_room_angled.jpg",
+      "bg_pos": "90% 22%",
+      "day": "Gün 13 / Day 13",
+      "tr": {
+        "badge": "LİDERLİK & YK · 2026",
+        "title": "Yönetim Kurulları Neden Doğru CEO'yu Yanlış Kriterlerle Arıyor?",
+        "subtitle": "Dünün başarı profili, yarının büyüme problemini çözmez.",
+        "cta": "REELS · KAYDET →",
+        "scenes": [
+          {
+            "step": "01 · GEÇMİŞİN KOPYASI",
+            "heading": "Eski CEO'nun kopyasını aramak",
+            "body": "Şirketin bir önceki evresini yöneten profil, sıradaki ölçeklenme veya dönüşüm fazı için doğru profil olmayabilir."
+          },
+          {
+            "step": "02 · SEKTÖR KÖRLEŞMESİ",
+            "heading": "Sadece aynı sektörden aday bakmak",
+            "body": "Benzer karmaşıklıktaki komşu sektörlerden gelen liderler, yerleşik kör noktaları hızla kırabilir."
+          },
+          {
+            "step": "03 · KÜLTÜR DENGESİ",
+            "heading": "Uyum mu, sağlıklı meydan okuma mı?",
+            "body": "İyi bir CEO yalnızca kuruma uyum sağlayan değil, yönetim kuruluna doğru soruları sorabilen liderdir."
+          }
+        ],
+        "caption": "Yönetim Kurulları Neden Doğru CEO'yu Yanlış Kriterlerle Arıyor? ✨\n\n📍 CEO atamalarında en sık yapılan hata, şirketin gelecek 5 yılını değil geçmiş 5 yılını tarif eden bir profil aramaktır.\n\n💡 İpucu: Aday profilini yazmadan önce şu soruyu yanıtlayın: 'Önümüzdeki 36 ayda bu şirketin çözmesi gereken en zor 2 problem nedir?'\n\n📌 Kaydet & Yönetim Kurulu Danışmanlığı çözümlerimiz için biodaki bağlantıya göz atın (@hrsolutionx).\n\nSizce CEO seçiminde sektör deneyimi mi, dönüşüm liderliği mi daha ağır basar? Yorumda yazın 👇\n\n#CEOAtama #YonetimKurulu #LiderlikDanismanligi #ExecutiveSearch #HRSolutionX"
+      },
+      "en": {
+        "badge": "BOARD ADVISORY · 2026",
+        "title": "Why Boards Search for the Right CEO Using the Wrong Criteria",
+        "subtitle": "Yesterday's winning profile rarely solves tomorrow's growth challenge.",
+        "cta": "REEL · SAVE THIS →",
+        "scenes": [
+          {
+            "step": "01 · CLONING THE PAST",
+            "heading": "Hiring a replica of the outgoing CEO",
+            "body": "The leadership style that built the previous chapter is rarely the one required for the next stage of scale."
+          },
+          {
+            "step": "02 · INDUSTRY TUNNEL VISION",
+            "heading": "Filtering strictly within one sector",
+            "body": "Leaders from adjacent industries with comparable complexity often break blind spots far faster."
+          },
+          {
+            "step": "03 · CONSTRUCTIVE CHALLENGE",
+            "heading": "Comfort vs. strategic challenge",
+            "body": "The strongest CEOs do not just fit the board—they elevate the quality of debate inside it."
+          }
+        ],
+        "caption": "Why Boards Search for the Right CEO Using the Wrong Criteria ✨\n\n📍 The most common mistake in CEO succession is hiring for the company's last 5 years instead of its next 5.\n\n💡 Tip: Before drafting the brief, define the 2 hardest problems the business must solve in the next 36 months.\n\n📌 Save this & explore our Board & Leadership Advisory practice via our bio (@hrsolutionx).\n\nIn a CEO search, what weighs more: sector experience or transformation track record? Comment below 👇\n\n#CEOSuccession #BoardAdvisory #ExecutiveSearch #Leadership #HRSolutionX"
+      }
+    },
+    {
+      "id": "10",
+      "slug": "kuresel-yetenek-havuzu-davet",
+      "format": "reel",
+      "bg": "bg_skyline.png",
+      "day": "Gün 14 / Day 14",
+      "tr": {
+        "badge": "YETENEK HAVUZU · 2026",
+        "title": "Aktif İş Aramayan Üst Düzey Liderler Neden Yetenek Havuzumuzda?",
+        "subtitle": "Türkiye, Avrupa ve MENA bölgesindeki gizli C-Level roller için VIP arama ağı.",
+        "cta": "BİODAKİ LİNK →",
+        "scenes": [
+          {
+            "step": "01 · İLANSIZ ROLLER",
+            "heading": "Kritik rollerin çoğu hiç yayınlanmaz",
+            "body": "Üretim, teknoloji, enerji, limancılık ve finans sektörlerindeki üst düzey atamalar doğrudan kapalı ağımızdan ilerler."
+          },
+          {
+            "step": "02 · %100 NDA",
+            "heading": "Sıfır görünürlük, tam kontrol",
+            "body": "Profiliniz yalnızca kriterlerinizle örtüşen stratejik bir rol doğduğunda ve sizin yazılı onayınızla değerlendirilir."
+          },
+          {
+            "step": "03 · DOĞRU ZAMANLAMA",
+            "heading": "Doğru fırsat kapıyı çaldığında hazır olun",
+            "body": "hrsolutionx.com/cv üzerinden 2 dakikada gizli Yetenek Havuzu'na katılın."
+          }
+        ],
+        "caption": "Aktif İş Aramayan Üst Düzey Liderler Neden Yetenek Havuzumuzda? ✨\n\n📍 Kariyerinizin bir sonraki büyük adımı çoğu zaman bir iş ilanında değil, doğru zamanda gelen gizli bir telefonda saklıdır.\n\n💡 İpucu: Türkiye, Avrupa ve Orta Doğu coğrafyalarındaki C-Level ve Direktör aramalarımızda ilk baktığımız kaynak NDA korumalı Yetenek Havuzumuzdur.\n\n📌 Kaydet & biodaki bağlantıdan (`hrsolutionx.com/cv`) 2 dakikada profilinizi gizlilik güvencesiyle paylaşın (@hrsolutionx).\n\n2026'da yeni bir liderlik rolüne kapınız açık mı? Yorumda AÇIK veya ŞİMDİLİK HAYIR yazın 👇\n\n#YetenekHavuzu #CLevel #ExecutiveSearch #UstDuzeyYonetici #HRSolutionX"
+      },
+      "en": {
+        "badge": "TALENT POOL · 2026",
+        "title": "Why Passive Executives Join the HRSolutionX Talent Pool",
+        "subtitle": "Our confidential C-Level & Director network across Turkey, Europe, and MEA.",
+        "cta": "LINK IN BIO →",
+        "scenes": [
+          {
+            "step": "01 · UNLISTED MANDATES",
+            "heading": "The best roles are never posted",
+            "body": "Senior mandates across manufacturing, tech, energy, maritime, and finance are sourced directly through our private network."
+          },
+          {
+            "step": "02 · 100% NDA",
+            "heading": "Zero exposure, complete control",
+            "body": "Your profile is reviewed only when a role aligns with your mandate—and never shared without your explicit written approval."
+          },
+          {
+            "step": "03 · STRATEGIC TIMING",
+            "heading": "Be visible to the right room only",
+            "body": "Join our confidential Executive Talent Pool in 2 minutes at hrsolutionx.com/cv."
+          }
+        ],
+        "caption": "Why Passive Executives Join the HRSolutionX Talent Pool ✨\n\n📍 Your next career-defining mandate rarely appears on a job board—it begins with a confidential conversation.\n\n💡 Tip: For C-Level and Director mandates across Turkey, Europe, and MEA, our NDA-protected Talent Pool is always our first stop.\n\n📌 Save this & submit your profile confidentially in 2 minutes via our bio (`hrsolutionx.com/cv`) (@hrsolutionx).\n\nAre you open to the right leadership conversation in 2026? Comment OPEN or NOT YET 👇\n\n#ExecutiveTalentPool #CLevel #ExecutiveSearch #LeadershipCareers #HRSolutionX"
+      }
+    }
+  ]
+}

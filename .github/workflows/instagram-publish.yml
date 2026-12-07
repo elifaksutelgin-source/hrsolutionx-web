@@ -1,0 +1,69 @@
+name: Instagram Auto-Publish (HRSolutionX)
+
+on:
+  schedule:
+    # Pazartesi, Çarşamba, Cuma saat 10:00 (İstanbul UTC+3 = 07:00 UTC)
+    - cron: '0 7 * * 1,3,5'
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Language (tr or en)'
+        required: true
+        default: 'tr'
+        type: choice
+        options:
+          - tr
+          - en
+      post_id:
+        description: 'Specific Post ID (leave empty for next queued post)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run (test without publishing)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish Instagram post
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: ${{ secrets.MEDIA_BASE_URL || 'https://www.hrsolutionx.com/instagram/output' }}
+        run: |
+          LANG="${{ inputs.lang || 'tr' }}"
+          POST_ID="${{ inputs.post_id }}"
+          DRY_FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          if [ -n "$POST_ID" ]; then
+            python3 instagram/publish.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
+          else
+            python3 instagram/publish.py --next --lang "$LANG" $DRY_FLAG
+          fi
+
+      - name: Save published queue state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "HRSolutionX Bot"
+          git config user.email "bot@hrsolutionx.com"
+          git add instagram/published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(instagram): record published post"
+            git push
+          fi

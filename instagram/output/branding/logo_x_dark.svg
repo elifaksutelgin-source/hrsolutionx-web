@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <!-- Thick arm: bottom-left to top-right, deep black core fading smoothly toward both tips -->
+    <linearGradient id="thickGrad" x1="175" y1="900" x2="825" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A9A9A"/>
+      <stop offset="16%" stop-color="#111111"/>
+      <stop offset="84%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#9A9A9A"/>
+    </linearGradient>
+    <!-- Thin arm: top-left to bottom-right, deep black core fading smoothly toward both tips -->
+    <linearGradient id="thinGrad" x1="185" y1="115" x2="815" y2="885" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8C8C8C"/>
+      <stop offset="18%" stop-color="#111111"/>
+      <stop offset="82%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#8C8C8C"/>
+    </linearGradient>
+  </defs>
+  <!-- Thin diagonal arm -->
+  <line x1="185" y1="115" x2="815" y2="885" stroke="url(#thinGrad)" stroke-width="17" stroke-linecap="butt"/>
+  <!-- Thick diagonal arm -->
+  <line x1="175" y1="900" x2="825" y2="100" stroke="url(#thickGrad)" stroke-width="92" stroke-linecap="butt"/>
+</svg>
