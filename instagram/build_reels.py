@@ -94,7 +94,7 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
         # Smooth continuous rotating X logo matching hrsolutionx.com (.dynamic-x)
         filters.append(
             f"[{x_idx}:v]format=rgba,scale=340:340,"
-            f"colorchannelmixer=aa=0.22,"
+            f"colorchannelmixer=aa=0.82,"
             f"rotate=2*PI*t/14:c=none:ow=340:oh=340[xspin]"
         )
         filters.append("[vbase][xspin]overlay=x=665:y=310:shortest=1,format=yuv420p[vout]")
