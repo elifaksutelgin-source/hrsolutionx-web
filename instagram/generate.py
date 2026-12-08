@@ -51,19 +51,19 @@ def ensure_editorial_backgrounds(page):
                 <stop offset="100%" stop-color="#0A0D0E"/>
               </linearGradient>
               <radialGradient id="glow" cx="72%" cy="22%" r="55%">
-                <stop offset="0%" stop-color="#70AFB5" stop-opacity="0.34"/>
-                <stop offset="55%" stop-color="#1B5B63" stop-opacity="0.14"/>
+                <stop offset="0%" stop-color="#555555" stop-opacity="0.34"/>
+                <stop offset="55%" stop-color="#111111" stop-opacity="0.14"/>
                 <stop offset="100%" stop-color="#0A0D0E" stop-opacity="0"/>
               </radialGradient>
               <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0%" stop-color="#9BD0D5" stop-opacity="0.22"/>
-                <stop offset="100%" stop-color="#1B5B63" stop-opacity="0"/>
+                <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
               </linearGradient>
             </defs>
             <rect width="1080" height="1920" fill="url(#sky)"/>
             <rect width="1080" height="1920" fill="url(#glow)"/>
             <!-- Architectural glass curtain wall mullions -->
-            <g stroke="#70AFB5" stroke-opacity="0.16" stroke-width="2">
+            <g stroke="#555555" stroke-opacity="0.16" stroke-width="2">
               <line x1="180" y1="0" x2="180" y2="1920"/>
               <line x1="390" y1="0" x2="390" y2="1920"/>
               <line x1="600" y1="0" x2="600" y2="1920"/>
@@ -94,20 +94,20 @@ def ensure_editorial_backgrounds(page):
                 <stop offset="100%" stop-color="#090B0C"/>
               </linearGradient>
               <radialGradient id="g2" cx="28%" cy="20%" r="60%">
-                <stop offset="0%" stop-color="#70AFB5" stop-opacity="0.38"/>
-                <stop offset="60%" stop-color="#1B5B63" stop-opacity="0.12"/>
+                <stop offset="0%" stop-color="#555555" stop-opacity="0.38"/>
+                <stop offset="60%" stop-color="#111111" stop-opacity="0.12"/>
                 <stop offset="100%" stop-color="#090B0C" stop-opacity="0"/>
               </radialGradient>
             </defs>
             <rect width="1080" height="1920" fill="url(#s2)"/>
             <rect width="1080" height="1920" fill="url(#g2)"/>
             <!-- Dramatic high-rise tower geometry (Levent/Maslak mood) -->
-            <polygon points="110,1920 110,430 330,360 330,1920" fill="#132227" stroke="#70AFB5" stroke-opacity="0.22" stroke-width="2"/>
+            <polygon points="110,1920 110,430 330,360 330,1920" fill="#132227" stroke="#555555" stroke-opacity="0.22" stroke-width="2"/>
             <polygon points="330,1920 330,360 440,420 440,1920" fill="#0C1619"/>
-            <polygon points="520,1920 520,240 790,170 790,1920" fill="#162A30" stroke="#70AFB5" stroke-opacity="0.25" stroke-width="2"/>
+            <polygon points="520,1920 520,240 790,170 790,1920" fill="#162A30" stroke="#555555" stroke-opacity="0.25" stroke-width="2"/>
             <polygon points="790,1920 790,170 930,255 930,1920" fill="#0C1417"/>
             <!-- Tower floor lines -->
-            <g stroke="#70AFB5" stroke-opacity="0.18" stroke-width="1.5">
+            <g stroke="#555555" stroke-opacity="0.18" stroke-width="1.5">
               <line x1="535" y1="300" x2="775" y2="245"/><line x1="535" y1="365" x2="775" y2="310"/>
               <line x1="535" y1="430" x2="775" y2="375"/><line x1="535" y1="495" x2="775" y2="440"/>
               <line x1="535" y1="560" x2="775" y2="505"/><line x1="535" y1="625" x2="775" y2="570"/>
@@ -127,14 +127,14 @@ def ensure_editorial_backgrounds(page):
               </linearGradient>
               <radialGradient id="g3" cx="80%" cy="18%" r="65%">
                 <stop offset="0%" stop-color="#8BC4C9" stop-opacity="0.28"/>
-                <stop offset="50%" stop-color="#1B5B63" stop-opacity="0.16"/>
+                <stop offset="50%" stop-color="#111111" stop-opacity="0.16"/>
                 <stop offset="100%" stop-color="#0B0C0D" stop-opacity="0"/>
               </radialGradient>
             </defs>
             <rect width="1080" height="1920" fill="url(#s3)"/>
             <rect width="1080" height="1920" fill="url(#g3)"/>
             <!-- Architectural louver shadow blinds -->
-            <g fill="#70AFB5" fill-opacity="0.09">
+            <g fill="#555555" fill-opacity="0.09">
               <polygon points="0,120 1080,0 1080,75 0,195"/>
               <polygon points="0,280 1080,160 1080,235 0,355"/>
               <polygon points="0,440 1080,320 1080,395 0,515"/>
@@ -142,7 +142,7 @@ def ensure_editorial_backgrounds(page):
               <polygon points="0,760 1080,640 1080,715 0,835"/>
             </g>
             <!-- Quiet luxury architectural framing lines -->
-            <rect x="64" y="64" width="952" height="1792" fill="none" stroke="#70AFB5" stroke-opacity="0.14" stroke-width="1.5"/>
+            <rect x="64" y="64" width="952" height="1792" fill="none" stroke="#555555" stroke-opacity="0.14" stroke-width="1.5"/>
           </svg>
         """,
         "bg_bosphorus.png": """
@@ -156,7 +156,7 @@ def ensure_editorial_backgrounds(page):
               </linearGradient>
               <radialGradient id="g4" cx="50%" cy="44%" r="52%">
                 <stop offset="0%" stop-color="#9CD1D6" stop-opacity="0.32"/>
-                <stop offset="60%" stop-color="#1B5B63" stop-opacity="0.12"/>
+                <stop offset="60%" stop-color="#111111" stop-opacity="0.12"/>
                 <stop offset="100%" stop-color="#090D0F" stop-opacity="0"/>
               </radialGradient>
             </defs>
@@ -175,7 +175,7 @@ def ensure_editorial_backgrounds(page):
               <line x1="740" y1="560" x2="740" y2="760" stroke-width="1.5"/>
             </g>
             <!-- Calm water horizon reflections -->
-            <g stroke="#70AFB5" stroke-opacity="0.2" stroke-width="2">
+            <g stroke="#555555" stroke-opacity="0.2" stroke-width="2">
               <line x1="180" y1="890" x2="420" y2="890"/>
               <line x1="540" y1="935" x2="900" y2="935"/>
               <line x1="280" y1="985" x2="720" y2="985"/>
@@ -193,13 +193,13 @@ def ensure_editorial_backgrounds(page):
               </linearGradient>
               <linearGradient id="shaft" x1="0" y1="0" x2="0.7" y2="1">
                 <stop offset="0%" stop-color="#A5D6DA" stop-opacity="0.28"/>
-                <stop offset="100%" stop-color="#1B5B63" stop-opacity="0"/>
+                <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
               </linearGradient>
             </defs>
             <rect width="1080" height="1920" fill="url(#s5)"/>
             <!-- Monumental geometric atrium ribs -->
             <polygon points="0,0 620,0 240,1920 0,1920" fill="url(#shaft)"/>
-            <g stroke="#70AFB5" stroke-opacity="0.2" fill="none" stroke-width="2">
+            <g stroke="#555555" stroke-opacity="0.2" fill="none" stroke-width="2">
               <path d="M0,180 L1080,540"/>
               <path d="M0,360 L1080,720"/>
               <path d="M0,540 L1080,900"/>
@@ -251,10 +251,10 @@ def base_css() -> str:
     }}
     .brand-wordmark .hr {{ font-weight: 700; color: #FFFFFF; }}
     .brand-wordmark .sol {{ font-weight: 400; color: rgba(255,255,255,0.86); }}
-    .brand-wordmark .x {{ font-weight: 700; color: #70AFB5; margin-left: 2px; }}
+    .brand-wordmark .x {{ font-weight: 700; color: #555555; margin-left: 2px; }}
     .brand-wordmark.dark .hr {{ color: #111111; }}
     .brand-wordmark.dark .sol {{ color: #444444; }}
-    .brand-wordmark.dark .x {{ color: #1B5B63; }}
+    .brand-wordmark.dark .x {{ color: #111111; }}
     """
 
 
@@ -270,46 +270,74 @@ def render_editorial_cover_html(
     handle: str,
     is_reel: bool = False,
     bg_pos: str = "center",
+    x_svg: str = "",
 ) -> str:
-    # Reels need extra safe-zone padding at top (220px) and bottom (340px) for Instagram UI overlays
+    # Reels need extra safe-zone padding at top (210px) and bottom (320px) for Instagram UI overlays
     pad_top = 210 if is_reel else 76
     pad_bottom = 320 if is_reel else 78
     pad_x = 76
-    title_size = 76 if is_reel else 72
+    title_size = 74 if is_reel else 70
     subtitle_size = 30 if is_reel else 28
     bg_css = (
         f"background-image: url('{bg_uri}'); background-size: cover; background-position: {bg_pos};"
         if bg_uri
-        else "background: radial-gradient(circle at 75% 20%, #1B5B63 0%, #142226 42%, #0D0F10 100%);"
+        else "background: linear-gradient(180deg, #F5F5F5 0%, #FFFFFF 100%);"
+    )
+    # On static Carousel covers, show subtle signature X watermark; on Reels, FFmpeg overlays the LIVE spinning X!
+    watermark_html = (
+        f'<div class="static-x">{x_svg}</div>'
+        if (x_svg and not is_reel)
+        else ""
     )
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><style>
 {base_css()}
+html, body {{ background: #FFFFFF; }}
 .canvas {{
   position: relative;
   width: {width}px;
   height: {height}px;
-  {bg_css}
+  background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: {pad_top}px {pad_x}px {pad_bottom}px {pad_x}px;
-  color: #FFFFFF;
+  color: #111111;
+  overflow: hidden;
+}}
+.photo-bg {{
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: {"56%" if is_reel else "52%"};
+  {bg_css}
+  opacity: 0.42;
+  filter: brightness(1.18) grayscale(100%);
+  z-index: 0;
 }}
 .scrim {{
   position: absolute;
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(10, 14, 16, 0.30) 0%,
-    rgba(10, 14, 16, 0.08) 28%,
-    rgba(10, 14, 16, 0.20) 44%,
-    rgba(10, 14, 16, 0.78) 64%,
-    rgba(10, 14, 16, 0.95) 86%,
-    rgba(10, 14, 16, 0.98) 100%
+    rgba(255, 255, 255, 0.35) 0%,
+    rgba(250, 250, 250, 0.62) 28%,
+    rgba(255, 255, 255, 0.94) 48%,
+    #FFFFFF 60%,
+    #FFFFFF 100%
   );
   z-index: 1;
 }}
+.static-x {{
+  position: absolute;
+  top: 150px;
+  right: 54px;
+  width: 340px;
+  height: 340px;
+  opacity: 0.14;
+  z-index: 1;
+  pointer-events: none;
+}}
+.static-x svg {{ width: 100%; height: 100%; }}
 .top-row, .bottom-block {{ position: relative; z-index: 2; }}
 .top-row {{
   display: flex;
@@ -322,34 +350,34 @@ def render_editorial_cover_html(
   gap: 10px;
   padding: 12px 24px;
   border-radius: 999px;
-  background: rgba(17, 17, 17, 0.62);
-  border: 1px solid rgba(112, 175, 181, 0.48);
-  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid rgba(17, 17, 17, 0.28);
+  box-shadow: 0 8px 24px rgba(17, 17, 17, 0.05);
   font-family: {FONT_STACK_MONO};
   font-size: 18px;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #E6F2F3;
+  color: #111111;
   text-transform: uppercase;
 }}
 .pill-dot {{
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #70AFB5;
+  background: #111111;
 }}
 .format-tag {{
   font-family: {FONT_STACK_MONO};
   font-size: 16px;
   font-weight: 600;
   letter-spacing: 0.18em;
-  color: rgba(255,255,255,0.72);
+  color: #555555;
   text-transform: uppercase;
 }}
 .teal-rule {{
   width: 88px;
   height: 4px;
-  background: #70AFB5;
+  background: #111111;
   margin-bottom: 30px;
 }}
 h1 {{
@@ -358,15 +386,15 @@ h1 {{
   font-weight: 600;
   line-height: 1.13;
   letter-spacing: -0.015em;
-  color: #FFFFFF;
+  color: #111111;
   margin-bottom: 28px;
 }}
 .subtitle {{
   font-family: {FONT_STACK_SANS};
   font-size: {subtitle_size}px;
   font-weight: 400;
-  line-height: 1.48;
-  color: rgba(242, 247, 248, 0.92);
+  line-height: 1.5;
+  color: #444444;
   max-width: 92%;
   margin-bottom: 44px;
 }}
@@ -375,7 +403,7 @@ h1 {{
   align-items: center;
   justify-content: space-between;
   padding-top: 28px;
-  border-top: 1px solid rgba(112, 175, 181, 0.28);
+  border-top: 1px solid #E5E5E5;
 }}
 .brand-attr {{
   display: flex;
@@ -387,23 +415,20 @@ h1 {{
   width: auto;
   object-fit: contain;
   object-position: left center;
-  filter: brightness(0) invert(1);
-  opacity: 0.96;
 }}
 .brand-attr .handle {{
   font-family: {FONT_STACK_MONO};
   font-size: 19px;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: #70AFB5;
+  color: #111111;
 }}
 .cta-pill {{
   display: inline-flex;
   align-items: center;
   padding: 15px 28px;
   border-radius: 999px;
-  background: #1B5B63;
-  border: 1px solid rgba(112, 175, 181, 0.55);
+  background: #111111;
   font-family: {FONT_STACK_MONO};
   font-size: 17px;
   font-weight: 600;
@@ -414,7 +439,9 @@ h1 {{
 </style></head>
 <body>
   <div class="canvas">
+    <div class="photo-bg"></div>
     <div class="scrim"></div>
+    {watermark_html}
     <div class="top-row">
       <div class="pill-badge"><span class="pill-dot"></span>{html.escape(badge)}</div>
       <div class="format-tag">{"REEL" if is_reel else "01 / 04"}</div>
@@ -448,7 +475,7 @@ def render_split_card_html(
     bg_css = (
         f"background-image: url('{bg_uri}'); background-size: cover; background-position: {bg_pos};"
         if bg_uri
-        else "background: linear-gradient(135deg, #1B5B63 0%, #111111 100%);"
+        else "background: linear-gradient(135deg, #111111 0%, #111111 100%);"
     )
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><style>
@@ -515,7 +542,7 @@ def render_split_card_html(
 .teal-bar {{
   width: 72px;
   height: 4px;
-  background: #1B5B63;
+  background: #111111;
   margin-bottom: 30px;
 }}
 h2 {{
@@ -538,14 +565,14 @@ h2 {{
   justify-content: space-between;
   align-items: center;
   padding-top: 32px;
-  border-top: 1px solid #E6EAEA;
+  border-top: 1px solid #E5E5E5;
 }}
 .handle {{
   font-family: {FONT_STACK_MONO};
   font-size: 18px;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: #1B5B63;
+  color: #111111;
 }}
 .swipe {{
   font-family: {FONT_STACK_MONO};
@@ -591,27 +618,29 @@ def render_cta_card_html(
     bg_css = (
         f"background-image: url('{bg_uri}'); background-size: cover; background-position: center;"
         if bg_uri
-        else "background: linear-gradient(135deg, #1B5B63 0%, #111111 100%);"
+        else "background: linear-gradient(135deg, #111111 0%, #111111 100%);"
     )
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><style>
 {base_css()}
+.bg-blur {{
+  position: absolute;
+  inset: -40px;
+  {bg_css}
+  filter: blur(26px) brightness(1.35) grayscale(100%);
+  opacity: 0.35;
+  z-index: 1;
+}}
 .canvas {{
   position: relative;
   width: 1080px;
   height: 1350px;
+  background: #F6F6F6;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-}}
-.bg-blur {{
-  position: absolute;
-  inset: -40px;
-  {bg_css}
-  filter: blur(22px) brightness(0.35);
-  z-index: 1;
 }}
 .top-meta {{
   position: absolute;
@@ -625,7 +654,7 @@ def render_cta_card_html(
   font-size: 18px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: rgba(255,255,255,0.82);
+  color: #111111;
 }}
 .card {{
   position: relative;
@@ -651,8 +680,8 @@ def render_cta_card_html(
   display: inline-block;
   padding: 10px 22px;
   border-radius: 999px;
-  background: #EEF5F6;
-  color: #1B5B63;
+  background: #F2F2F2;
+  color: #111111;
   font-family: {FONT_STACK_MONO};
   font-size: 16px;
   font-weight: 600;
@@ -680,7 +709,7 @@ p {{
   display: inline-block;
   padding: 24px 48px;
   border-radius: 999px;
-  background: #1B5B63;
+  background: #111111;
   color: #FFFFFF;
   font-family: {FONT_STACK_MONO};
   font-size: 21px;
@@ -725,30 +754,40 @@ def render_reel_scene_html(
     bg_css = (
         f"background-image: url('{bg_uri}'); background-size: cover; background-position: {bg_pos};"
         if bg_uri
-        else "background: linear-gradient(160deg, #1B5B63 0%, #111111 100%);"
+        else "background: linear-gradient(160deg, #F5F5F5 0%, #FFFFFF 100%);"
     )
     return f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><style>
 {base_css()}
+html, body {{ background: #FFFFFF; }}
 .canvas {{
   position: relative;
   width: 1080px;
   height: 1920px;
-  {bg_css}
+  background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 210px 78px 340px 78px;
-  color: #FFFFFF;
+  color: #111111;
+  overflow: hidden;
+}}
+.photo-bg {{
+  position: absolute;
+  inset: 0;
+  {bg_css}
+  opacity: 0.24;
+  filter: brightness(1.22) grayscale(100%);
+  z-index: 0;
 }}
 .scrim {{
   position: absolute;
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(10, 14, 16, 0.58) 0%,
-    rgba(10, 14, 16, 0.78) 50%,
-    rgba(10, 14, 16, 0.94) 100%
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(250, 250, 250, 0.88) 45%,
+    rgba(255, 255, 255, 0.98) 100%
   );
   z-index: 1;
 }}
@@ -761,68 +800,69 @@ def render_reel_scene_html(
 .badge {{
   padding: 11px 22px;
   border-radius: 999px;
-  background: rgba(17, 17, 17, 0.65);
-  border: 1px solid rgba(112, 175, 181, 0.45);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid rgba(17, 17, 17, 0.28);
   font-family: {FONT_STACK_MONO};
   font-size: 17px;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #E6F2F3;
+  color: #111111;
 }}
 .counter {{
   font-family: {FONT_STACK_MONO};
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.16em;
-  color: #70AFB5;
+  color: #111111;
 }}
 .center {{
-  background: rgba(17, 22, 24, 0.72);
-  border: 1px solid rgba(112, 175, 181, 0.35);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #E4E4E4;
   border-radius: 32px;
   padding: 64px 58px;
-  backdrop-filter: blur(14px);
+  box-shadow: 0 28px 70px rgba(17, 17, 17, 0.08);
 }}
 .step {{
   font-family: {FONT_STACK_MONO};
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.18em;
-  color: #70AFB5;
+  color: #111111;
   margin-bottom: 22px;
 }}
 h2 {{
   font-family: {FONT_STACK_SERIF};
-  font-size: 62px;
+  font-size: 60px;
   font-weight: 600;
   line-height: 1.18;
-  color: #FFFFFF;
+  color: #111111;
   margin-bottom: 28px;
 }}
 p {{
   font-family: {FONT_STACK_SANS};
   font-size: 34px;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.55;
-  color: rgba(240, 246, 247, 0.9);
+  color: #3A3A3A;
 }}
 .bottom {{
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding-top: 24px;
-  border-top: 1px solid rgba(112, 175, 181, 0.25);
+  border-top: 1px solid #E5E5E5;
 }}
 .handle {{
   font-family: {FONT_STACK_MONO};
   font-size: 20px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #70AFB5;
+  color: #111111;
 }}
 </style></head>
 <body>
   <div class="canvas">
+    <div class="photo-bg"></div>
     <div class="scrim"></div>
     <div class="top">
       <div class="badge">{html.escape(badge)}</div>
@@ -834,7 +874,7 @@ p {{
       <p>{html.escape(body)}</p>
     </div>
     <div class="bottom">
-      <img src="{logo_uri}" alt="HRSolutionX" style="height: 36px; width: auto; filter: brightness(0) invert(1); opacity: 0.95;" />
+      <img src="{logo_uri}" alt="HRSolutionX" style="height: 36px; width: auto;" />
       <span class="handle">{html.escape(handle)}</span>
     </div>
   </div>
@@ -926,7 +966,7 @@ def render_highlight_cover_html(label: str, sub: str) -> str:
   font-size: 24px;
   font-weight: 600;
   letter-spacing: 0.24em;
-  color: #70AFB5;
+  color: #555555;
   text-transform: uppercase;
 }}
 .label {{
@@ -939,7 +979,7 @@ def render_highlight_cover_html(label: str, sub: str) -> str:
 .bar {{
   width: 72px;
   height: 4px;
-  background: #70AFB5;
+  background: #555555;
 }}
 </style></head>
 <body>
@@ -990,22 +1030,22 @@ def build_grid_preview(lang: str, posts: list, out_lang_dir: Path):
   body {{ font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; background: #0E0F10; color: #FFFFFF; margin: 0; padding: 40px 20px; }}
   .phone {{ max-width: 935px; margin: 0 auto; }}
   .header {{ display: flex; gap: 36px; align-items: center; padding-bottom: 32px; border-bottom: 1px solid #26292B; margin-bottom: 24px; }}
-  .avatar {{ width: 132px; height: 132px; border-radius: 50%; border: 3px solid #1B5B63; object-fit: cover; }}
+  .avatar {{ width: 132px; height: 132px; border-radius: 50%; border: 3px solid #111111; object-fit: cover; }}
   .meta h1 {{ font-size: 24px; margin: 0 0 8px 0; font-weight: 600; }}
-  .meta .name {{ font-size: 15px; color: #70AFB5; font-weight: 600; margin-bottom: 10px; }}
+  .meta .name {{ font-size: 15px; color: #555555; font-weight: 600; margin-bottom: 10px; }}
   .meta .bio {{ font-size: 14px; line-height: 1.55; color: #D4D8DA; }}
-  .meta a {{ color: #70AFB5; text-decoration: none; }}
+  .meta a {{ color: #555555; text-decoration: none; }}
   .grid {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }}
   .tile {{ position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #1A1C1E; }}
   .tile img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
-  .tag {{ position: absolute; top: 10px; right: 10px; background: rgba(17,17,17,0.78); color: #70AFB5; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; }}
+  .tag {{ position: absolute; top: 10px; right: 10px; background: rgba(17,17,17,0.78); color: #555555; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 9px; border-radius: 999px; }}
 </style></head>
 <body>
   <div class="phone">
     <div class="header">
       <img class="avatar" src="../branding/profile_avatar.png" alt="HRSolutionX" />
       <div class="meta">
-        <h1>@hrsolutionx <span style="font-weight:400; color:#70AFB5; font-size:14px;">({lang.upper()} PREVIEW)</span></h1>
+        <h1>@hrsolutionx <span style="font-weight:400; color:#555555; font-size:14px;">({lang.upper()} PREVIEW)</span></h1>
         <div class="name">HRSolutionX | Executive Search &amp; Strategic HR</div>
         <div class="bio">{bio}</div>
       </div>
@@ -1111,7 +1151,7 @@ def main():
                     render_page(
                         page,
                         render_editorial_cover_html(
-                            1080, 1350, bg_uri, logo_uri, d["badge"], d["title"], d["subtitle"], d["cta"], handle, is_reel=False, bg_pos=bg_pos
+                            1080, 1350, bg_uri, logo_uri, d["badge"], d["title"], d["subtitle"], d["cta"], handle, is_reel=False, bg_pos=bg_pos, x_svg=svg_dark
                         ),
                         1080,
                         1350,

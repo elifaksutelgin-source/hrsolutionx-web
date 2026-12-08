@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent
 POSTS_FILE = ROOT / "posts.json"
 OUT_DIR = ROOT / "output"
 AUDIO_FILE = ROOT / "audio" / "bg.mp3"
+SPIN_X_PNG = OUT_DIR / "branding" / "logo_x_print_dark_300dpi.png"
 
 
 def get_ffmpeg() -> str:
@@ -55,11 +56,15 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
         inputs += ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(img)]
 
     has_music = AUDIO_FILE.exists()
+    has_spin_x = SPIN_X_PNG.exists()
     total_dur = sum(durs) - fade * (len(frames) - 1)
     if has_music:
         inputs += ["-stream_loop", "-1", "-i", str(AUDIO_FILE)]
     else:
         inputs += ["-f", "lavfi", "-t", f"{total_dur:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+
+    if has_spin_x:
+        inputs += ["-loop", "1", "-t", f"{total_dur:.2f}", "-i", str(SPIN_X_PNG)]
 
     # 100% zero-jitter rock-steady 1080x1920 frames with silky-smooth cinematic transitions
     filters = []
@@ -69,12 +74,12 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
             f"fps={fps},format=yuv420p,setsar=1[v{i}]"
         )
 
-    # Chain silky-smooth transitions (smoothleft + fade) with zero pixel wobble
-    transitions = ["fade", "smoothleft", "fade"]
+    # Chain silky-smooth transitions (fade + smoothleft) with zero pixel wobble
+    transitions = ["fade", "smoothleft", "fade", "smoothleft"]
     prev = "v0"
     offset = durs[0] - fade
     for i in range(1, len(frames)):
-        out_lbl = f"xf{i}" if i < len(frames) - 1 else "vout"
+        out_lbl = f"xf{i}" if i < len(frames) - 1 else "vbase"
         tr = transitions[(i - 1) % len(transitions)]
         filters.append(
             f"[{prev}][v{i}]xfade=transition={tr}:duration={fade:.2f}:offset={offset:.2f}[{out_lbl}]"
@@ -84,6 +89,17 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
             offset += durs[i] - fade
 
     audio_idx = len(frames)
+    if has_spin_x:
+        x_idx = audio_idx + 1
+        # Smooth continuous rotating X logo matching hrsolutionx.com (.dynamic-x)
+        filters.append(
+            f"[{x_idx}:v]format=rgba,scale=340:340,"
+            f"colorchannelmixer=aa=0.22,"
+            f"rotate=2*PI*t/14:c=none:ow=340:oh=340[xspin]"
+        )
+        filters.append("[vbase][xspin]overlay=x=665:y=310:shortest=1,format=yuv420p[vout]")
+    else:
+        filters.append("[vbase]format=yuv420p[vout]")
     if has_music:
         filters.append(
             f"[{audio_idx}:a]atrim=0:{total_dur:.2f},afade=t=in:st=0:d=0.6,"
