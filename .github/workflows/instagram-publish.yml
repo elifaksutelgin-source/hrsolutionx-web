@@ -2,8 +2,8 @@ name: HRSolutionX Instagram Auto-Publish
 
 on:
   schedule:
-    # Pazartesi, Çarşamba, Cuma saat 10:00 (İstanbul UTC+3 = 07:00 UTC)
-    - cron: '0 7 * * 1,3,5'
+    # Her gün saat 10:12 (İstanbul UTC+3 = 07:12 UTC)
+    - cron: '12 7 * * *'
   workflow_dispatch:
     inputs:
       lang:
