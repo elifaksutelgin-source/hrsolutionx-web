@@ -60,16 +60,21 @@ def connect_instagram():
         raise RuntimeError("Missing IG_USERNAME and IG_SESSION/IG_PASSWORD environment variables.")
 
     from instagrapi import Client
+    import urllib.parse
 
     client = Client()
     client.delay_range = [1, 3]
     sessionid = ""
     if session_raw:
-        settings = json.loads(session_raw)
-        if not isinstance(settings, dict):
-            raise ValueError("Invalid IG_SESSION JSON format.")
-        client.set_settings(settings)
-        sessionid = (settings.get("authorization_data") or {}).get("sessionid", "")
+        if session_raw.startswith("{"):
+            settings = json.loads(session_raw)
+            if not isinstance(settings, dict):
+                raise ValueError("Invalid IG_SESSION JSON format.")
+            client.set_settings(settings)
+            sessionid = (settings.get("authorization_data") or {}).get("sessionid", "")
+        else:
+            # Accept raw browser sessionid cookie directly as well
+            sessionid = urllib.parse.unquote(session_raw)
 
     if sessionid:
         client.login_by_sessionid(sessionid)
