@@ -4,3 +4,4 @@ instagram/.env
 instagram/private-connection/
 __pycache__/
 *.pyc
+dist/
