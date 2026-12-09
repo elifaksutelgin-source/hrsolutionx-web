@@ -20,7 +20,7 @@ import json
 import os
 import sys
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from PIL import Image
 
@@ -100,6 +100,7 @@ def main():
     parser.add_argument("--lang", choices=["tr", "en"], default="tr")
     parser.add_argument("--post", default=None, help="Specific post ID (e.g. 01)")
     parser.add_argument("--next", action="store_true", help="Publish the next unpublished post")
+    parser.add_argument("--once-per-day", action="store_true", help="Skip if a post was already published today (Europe/Istanbul)")
     parser.add_argument("--status", action="store_true", help="Show publish queue status")
     parser.add_argument("--verify", action="store_true", help="Verify Instagram login without posting")
     parser.add_argument("--dry-run", action="store_true", help="Preview files & caption without posting")
@@ -133,6 +134,20 @@ def main():
             sys.exit(f"Post ID {args.post} not found in posts.json")
         target = matches[0]
     elif args.next:
+        if args.once_per_day:
+            ist_tz = timezone(timedelta(hours=3))
+            today_ist = datetime.now(ist_tz).strftime("%Y-%m-%d")
+            for item in state["published"]:
+                if item.get("lang") != args.lang:
+                    continue
+                pub_at = item.get("published_at", "")
+                try:
+                    dt = datetime.fromisoformat(pub_at.replace("Z", "+00:00")).astimezone(ist_tz)
+                    if dt.strftime("%Y-%m-%d") == today_ist:
+                        print(f"Already published Post #{item['id']} today ({today_ist} Istanbul). Skipping.")
+                        return
+                except ValueError:
+                    pass
         for p in posts:
             if (p["id"], args.lang) not in done_keys:
                 target = p

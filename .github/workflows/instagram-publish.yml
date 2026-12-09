@@ -2,8 +2,9 @@ name: HRSolutionX Instagram Auto-Publish
 
 on:
   schedule:
-    # Her gün saat 10:12 (İstanbul UTC+3 = 07:12 UTC)
-    - cron: '12 7 * * *'
+    # Her gün 10:12 - 11:57 arası (İstanbul UTC+3 = 07:12-08:57 UTC) 15 dakikada bir yedek kontrol.
+    # GitHub Actions ücretsiz cron'u 07:12'yi atlasa bile 15 dk sonra yakalar; --once-per-day günde en fazla 1 post garantiler.
+    - cron: '12,27,42,57 7,8 * * *'
   workflow_dispatch:
     inputs:
       lang:
@@ -57,6 +58,8 @@ jobs:
           fi
           if [ -n "$POST_ID" ]; then
             python3 instagram/publish.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 instagram/publish.py --next --once-per-day --lang "$LANG" $DRY_FLAG
           else
             python3 instagram/publish.py --next --lang "$LANG" $DRY_FLAG
           fi
