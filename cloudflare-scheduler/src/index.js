@@ -8,16 +8,15 @@
  *   - GITHUB_TOKEN : GitHub token with Actions write permission on the repo
  */
 
-async function dispatchGithubWorkflow(env, reason) {
+async function dispatchGithubWorkflow(env, workflow, reason) {
   const token = (env.GITHUB_TOKEN || "").trim();
   if (!token) {
-    console.error(JSON.stringify({ event: "dispatch_error", reason, error: "Missing GITHUB_TOKEN secret" }));
+    console.error(JSON.stringify({ event: "dispatch_error", reason, workflow, error: "Missing GITHUB_TOKEN secret" }));
     return { ok: false, status: 500, error: "Missing GITHUB_TOKEN secret" };
   }
 
   const owner = env.GH_OWNER || "elifaksutelgin-source";
   const repo = env.GH_REPO || "hrsolutionx-web";
-  const workflow = env.GH_WORKFLOW || "instagram-publish.yml";
   const lang = env.IG_LANG || "tr";
 
   const url = `https://api.github.com/repos/${owner}/${repo}/actions/workflows/${workflow}/dispatches`;
@@ -52,7 +51,10 @@ async function dispatchGithubWorkflow(env, reason) {
 
 export default {
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(dispatchGithubWorkflow(env, `cron:${controller.cron}`));
+    const workflow = controller.cron === "30 6 * * *"
+      ? "linkedin-publish.yml"
+      : (env.GH_WORKFLOW || "instagram-publish.yml");
+    ctx.waitUntil(dispatchGithubWorkflow(env, workflow, `cron:${controller.cron}`));
   },
 
   async fetch(request, env) {

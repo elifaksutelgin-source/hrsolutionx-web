@@ -1,0 +1,67 @@
+name: HRSolutionX LinkedIn Auto-Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Language (tr or en)'
+        required: true
+        default: 'tr'
+        type: choice
+        options:
+          - tr
+          - en
+      post_id:
+        description: 'Specific Post ID (leave empty for next queued post)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run (test without posting)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hrsolutionx-linkedin-automatic
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - name: Publish next LinkedIn Document Post (Company + Personal)
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_ORG_URN: ${{ secrets.LINKEDIN_ORG_URN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+        run: |
+          LANG="${{ inputs.lang || 'tr' }}"
+          POST_ID="${{ inputs.post_id }}"
+          DRY_FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          if [ -n "$POST_ID" ]; then
+            python3 linkedin/publish_linkedin.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
+          else
+            python3 linkedin/publish_linkedin.py --next --once-per-day --lang "$LANG" $DRY_FLAG
+          fi
+      - name: Save LinkedIn published queue state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "HRSolutionX Bot"
+          git config user.email "bot@hrsolutionx.com"
+          git add linkedin/published_linkedin.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(linkedin): record published LinkedIn post"
+            git push
+          fi

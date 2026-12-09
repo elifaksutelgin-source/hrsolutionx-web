@@ -10,8 +10,8 @@
     }
   },
   "triggers": {
-    // Her gün tam 10:12:00 (07:12 UTC) + bugünkü 13:40:00 (10:40 UTC) canlı test
-    "crons": ["12 7 * * *", "40 10 * * *"]
+    // 09:30 İstanbul (06:30 UTC) LinkedIn | 10:12 İstanbul (07:12 UTC) Instagram | 13:40 canlı IG test
+    "crons": ["30 6 * * *", "12 7 * * *", "40 10 * * *"]
   },
   "vars": {
     "GH_OWNER": "elifaksutelgin-source",
