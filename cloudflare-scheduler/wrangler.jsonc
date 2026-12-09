@@ -10,8 +10,8 @@
     }
   },
   "triggers": {
-    // Her gün tam 10:12:00 (07:12 UTC) + bugünkü 12:51:00 (09:51 UTC) canlı test
-    "crons": ["12 7 * * *", "51 9 * * *"]
+    // Her gün tam 10:12:00 (07:12 UTC) + bugünkü 13:40:00 (10:40 UTC) canlı test
+    "crons": ["12 7 * * *", "40 10 * * *"]
   },
   "vars": {
     "GH_OWNER": "elifaksutelgin-source",
