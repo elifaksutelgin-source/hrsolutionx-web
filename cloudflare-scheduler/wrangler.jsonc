@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hrsolutionx-ig-scheduler",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-09",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "triggers": {
+    // Her gün tam 10:12:00 (İstanbul UTC+3 = 07:12:00 UTC)
+    "crons": ["12 7 * * *"]
+  },
+  "vars": {
+    "GH_OWNER": "elifaksutelgin-source",
+    "GH_REPO": "hrsolutionx-web",
+    "GH_WORKFLOW": "instagram-publish.yml",
+    "IG_LANG": "tr"
+  }
+}

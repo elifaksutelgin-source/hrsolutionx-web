@@ -58,10 +58,8 @@ jobs:
           fi
           if [ -n "$POST_ID" ]; then
             python3 instagram/publish.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
-            python3 instagram/publish.py --next --once-per-day --lang "$LANG" $DRY_FLAG
           else
-            python3 instagram/publish.py --next --lang "$LANG" $DRY_FLAG
+            python3 instagram/publish.py --next --once-per-day --lang "$LANG" $DRY_FLAG
           fi
       - name: Save published queue state
         if: ${{ inputs.dry_run != true }}
