@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "hrsolutionx.com"
+        }
+      ],
+      "destination": "https://www.hrsolutionx.com/:path",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -13,8 +24,63 @@
       "permanent": true
     },
     {
+      "source": "/cv",
+      "destination": "/iletisim",
+      "permanent": true
+    },
+    {
       "source": "/cv.html",
-      "destination": "/cv",
+      "destination": "/iletisim",
+      "permanent": true
+    },
+    {
+      "source": "/en/candidates",
+      "destination": "/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/en/candidates.html",
+      "destination": "/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/ust-duzey-yonetici-secimi",
+      "destination": "/yonetim-kurulu-ve-liderlik-danismanligi",
+      "permanent": true
+    },
+    {
+      "source": "/ust-duzey-yonetici-secimi.html",
+      "destination": "/yonetim-kurulu-ve-liderlik-danismanligi",
+      "permanent": true
+    },
+    {
+      "source": "/en/executive-search",
+      "destination": "/en/board-and-leadership-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/en/executive-search.html",
+      "destination": "/en/board-and-leadership-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/rehber-executive-search-sureci",
+      "destination": "/rehber-aile-sirketlerinde-profesyonellesme",
+      "permanent": true
+    },
+    {
+      "source": "/rehber-executive-search-sureci.html",
+      "destination": "/rehber-aile-sirketlerinde-profesyonellesme",
+      "permanent": true
+    },
+    {
+      "source": "/en/executive-search-process-guide",
+      "destination": "/en/professionalising-family-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/en/executive-search-process-guide.html",
+      "destination": "/en/professionalising-family-businesses",
       "permanent": true
     },
     {
@@ -40,16 +106,6 @@
     {
       "source": "/rehber-aile-sirketlerinde-profesyonellesme.html",
       "destination": "/rehber-aile-sirketlerinde-profesyonellesme",
-      "permanent": true
-    },
-    {
-      "source": "/rehber-executive-search-sureci.html",
-      "destination": "/rehber-executive-search-sureci",
-      "permanent": true
-    },
-    {
-      "source": "/ust-duzey-yonetici-secimi.html",
-      "destination": "/ust-duzey-yonetici-secimi",
       "permanent": true
     },
     {

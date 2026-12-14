@@ -1598,3 +1598,17 @@ html[lang="en"] .service-detail h1 { overflow-wrap: break-word; }
         mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.5) 55%, rgba(0, 0, 0, 0) 100%);
     }
 }
+
+
+/* ========== 2x2 GRID LAYOUT FOR 4 SERVICES & 4 INSIGHTS ========== */
+@media (min-width: 769px) {
+    #hizmetler .service-card {
+        flex-basis: calc(50% - 15px);
+    }
+}
+
+@media (min-width: 1025px) {
+    .insights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
