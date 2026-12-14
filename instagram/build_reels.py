@@ -146,6 +146,8 @@ def main():
     langs = ["tr", "en"] if args.lang == "all" else [args.lang]
     for lang in langs:
         for post in reels:
+            if post.get("prebuilt"):
+                continue
             folder = f"{post['id']}_{post['format']}_{post['slug']}"
             post_dir = OUT_DIR / lang / folder
             if not post_dir.exists():
