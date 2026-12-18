@@ -1,10 +1,6 @@
 name: HRSolutionX Instagram Auto-Publish
 
 on:
-  schedule:
-    # Her gün 10:12 - 11:57 arası (İstanbul UTC+3 = 07:12-08:57 UTC) 15 dakikada bir yedek kontrol.
-    # GitHub Actions ücretsiz cron'u 07:12'yi atlasa bile 15 dk sonra yakalar; --once-per-day günde en fazla 1 post garantiler.
-    - cron: '12,27,42,57 7,8 * * *'
   workflow_dispatch:
     inputs:
       lang:
@@ -69,5 +65,6 @@ jobs:
           git add instagram/published.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(instagram): record published post"
+            git pull --rebase origin main
             git push
           fi
