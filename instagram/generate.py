@@ -1141,7 +1141,7 @@ def main():
             swipe_label = "KAYDIR →" if lang == "tr" else "SWIPE →"
 
             for post in posts:
-                if post.get("prebuilt"):
+                if post.get("prebuilt") or post.get("bespoke"):
                     continue
                 d = post[lang]
                 bg_uri = file_to_data_uri(BG_DIR / post["bg"])

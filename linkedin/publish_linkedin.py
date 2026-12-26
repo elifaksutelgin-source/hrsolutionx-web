@@ -146,6 +146,9 @@ def main():
     parser.add_argument("--post", default=None)
     parser.add_argument("--next", action="store_true")
     parser.add_argument("--once-per-day", action="store_true")
+    parser.add_argument("--min-date", default="", help="Earliest Europe/Istanbul YYYY-MM-DD date to publish")
+    parser.add_argument("--status", action="store_true", help="Show LinkedIn publish queue status")
+    parser.add_argument("--export-pdfs", action="store_true", help="Export swipeable PDF decks for all pending posts")
     parser.add_argument("--verify", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -164,6 +167,33 @@ def main():
     state = load_state()
     done_keys = {(x["id"], x["lang"]) for x in state["published"]}
 
+    if args.status:
+        print(f"LinkedIn Queue Status ({args.lang.upper()}):")
+        for p in posts:
+            mark = "PUBLISHED" if (p["id"], args.lang) in done_keys else "PENDING  "
+            print(f"  [{mark}] #{p['id']} ({p['format']:8s}) — {p[args.lang]['title']}")
+        return
+
+    if args.export_pdfs:
+        pdf_out_dir = ROOT / "output" / args.lang
+        pdf_out_dir.mkdir(parents=True, exist_ok=True)
+        exported = 0
+        for p in posts:
+            if (p["id"], args.lang) in done_keys:
+                continue
+            folder = f"{p['id']}_{p['format']}_{p['slug']}"
+            local_dir = IG_OUT_DIR / args.lang / folder
+            slides = sorted(local_dir.glob("[0-9][0-9]_*.png"))
+            if not slides:
+                print(f"  [MISS] No numbered slides in {local_dir}")
+                continue
+            pdf_path = pdf_out_dir / f"{p['id']}_{p['slug']}.pdf"
+            build_slide_pdf(slides, pdf_path)
+            exported += 1
+            print(f"  [PDF] {pdf_path.relative_to(PROJECT_ROOT)} ({len(slides)} slides, {pdf_path.stat().st_size / 1024:.1f} KB)")
+        print(f"Done! Exported {exported} LinkedIn PDF decks.")
+        return
+
     target = None
     if args.post:
         matches = [p for p in posts if p["id"] == args.post]
@@ -171,9 +201,15 @@ def main():
             sys.exit(f"Post {args.post} not found")
         target = matches[0]
     elif args.next:
+        ist_tz = timezone(timedelta(hours=3))
+        today_ist = datetime.now(ist_tz).strftime("%Y-%m-%d")
+        if args.min_date and today_ist < args.min_date:
+            msg = f"LinkedIn schedule starts on {args.min_date} (today is {today_ist} Istanbul)."
+            if not args.dry_run:
+                print(f"{msg} Skipping.")
+                return
+            print(f"[DRY RUN] Note: {msg} Previewing next queued post:")
         if args.once_per_day:
-            ist_tz = timezone(timedelta(hours=3))
-            today_ist = datetime.now(ist_tz).strftime("%Y-%m-%d")
             for item in state["published"]:
                 if item.get("lang") != args.lang:
                     continue
@@ -197,7 +233,7 @@ def main():
 
     folder = f"{target['id']}_{target['format']}_{target['slug']}"
     local_dir = IG_OUT_DIR / args.lang / folder
-    slides = sorted(local_dir.glob("*.png"))
+    slides = sorted(local_dir.glob("[0-9][0-9]_*.png"))
     if not slides:
         sys.exit(f"No slides found in {local_dir}")
 

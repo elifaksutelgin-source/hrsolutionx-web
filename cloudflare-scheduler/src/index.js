@@ -49,12 +49,22 @@ async function dispatchGithubWorkflow(env, workflow, reason) {
   return { ok: false, status: resp.status, error: body };
 }
 
+const START_DATE_IST = "2026-12-28";
+
 export default {
   async scheduled(controller, env, ctx) {
-    const workflow = controller.cron === "30 6 * * *"
-      ? "linkedin-publish.yml"
-      : (env.GH_WORKFLOW || "instagram-publish.yml");
-    ctx.waitUntil(dispatchGithubWorkflow(env, workflow, `cron:${controller.cron}`));
+    const istDate = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+    if (istDate < START_DATE_IST) {
+      console.log(JSON.stringify({ event: "skip_before_start_date", istDate, startDate: START_DATE_IST }));
+      return;
+    }
+    const reason = `cron:${controller.cron}`;
+    ctx.waitUntil(
+      Promise.all([
+        dispatchGithubWorkflow(env, "instagram-publish.yml", reason),
+        dispatchGithubWorkflow(env, "linkedin-publish.yml", reason),
+      ])
+    );
   },
 
   async fetch(request, env) {
@@ -63,7 +73,7 @@ export default {
       return Response.json({
         status: "ok",
         service: "hrsolutionx-ig-scheduler",
-        schedule: "10:12 Europe/Istanbul (07:12 UTC)",
+        schedule: "10:00 Europe/Istanbul (07:00 UTC) daily starting 2026-12-28 (Instagram + LinkedIn)",
         workflow: env.GH_WORKFLOW || "instagram-publish.yml",
         hasGithubToken: Boolean(env.GITHUB_TOKEN),
       });

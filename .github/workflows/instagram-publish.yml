@@ -55,7 +55,7 @@ jobs:
           if [ -n "$POST_ID" ]; then
             python3 instagram/publish.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
           else
-            python3 instagram/publish.py --next --once-per-day --lang "$LANG" $DRY_FLAG
+            python3 instagram/publish.py --next --once-per-day --min-date 2026-12-28 --lang "$LANG" $DRY_FLAG
           fi
       - name: Save published queue state
         if: ${{ inputs.dry_run != true }}
@@ -65,6 +65,8 @@ jobs:
           git add instagram/published.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(instagram): record published post"
-            git pull --rebase origin main
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 3
+            done
           fi

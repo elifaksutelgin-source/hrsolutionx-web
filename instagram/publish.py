@@ -77,11 +77,21 @@ def connect_instagram():
             sessionid = urllib.parse.unquote(session_raw)
 
     if sessionid:
-        client.login_by_sessionid(sessionid)
+        try:
+            client.login_by_sessionid(sessionid)
+            actual = client.account_info().username.lower()
+        except Exception as exc:
+            if not password:
+                raise
+            print(f"Warning: IG_SESSION login failed ({type(exc).__name__}); trying IG_PASSWORD fallback...")
+            client = Client()
+            client.delay_range = [1, 3]
+            client.login(username, password)
+            actual = client.account_info().username.lower()
     else:
         client.login(username, password)
+        actual = client.account_info().username.lower()
 
-    actual = client.account_info().username.lower()
     if actual != username.lower():
         raise RuntimeError(f"Instagram account mismatch: expected @{username}, got @{actual}")
     return client, username
@@ -101,6 +111,7 @@ def main():
     parser.add_argument("--post", default=None, help="Specific post ID (e.g. 01)")
     parser.add_argument("--next", action="store_true", help="Publish the next unpublished post")
     parser.add_argument("--once-per-day", action="store_true", help="Skip if a post was already published today (Europe/Istanbul)")
+    parser.add_argument("--min-date", default="", help="Earliest Europe/Istanbul YYYY-MM-DD date to publish (e.g. 2026-12-28)")
     parser.add_argument("--status", action="store_true", help="Show publish queue status")
     parser.add_argument("--verify", action="store_true", help="Verify Instagram login without posting")
     parser.add_argument("--dry-run", action="store_true", help="Preview files & caption without posting")
@@ -134,9 +145,15 @@ def main():
             sys.exit(f"Post ID {args.post} not found in posts.json")
         target = matches[0]
     elif args.next:
+        ist_tz = timezone(timedelta(hours=3))
+        today_ist = datetime.now(ist_tz).strftime("%Y-%m-%d")
+        if args.min_date and today_ist < args.min_date:
+            msg = f"Schedule starts on {args.min_date} (today is {today_ist} Istanbul)."
+            if not args.dry_run:
+                print(f"{msg} Skipping.")
+                return
+            print(f"[DRY RUN] Note: {msg} Previewing next queued post:")
         if args.once_per_day:
-            ist_tz = timezone(timedelta(hours=3))
-            today_ist = datetime.now(ist_tz).strftime("%Y-%m-%d")
             for item in state["published"]:
                 if item.get("lang") != args.lang:
                     continue

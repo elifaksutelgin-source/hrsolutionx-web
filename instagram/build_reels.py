@@ -39,7 +39,7 @@ def get_ffmpeg() -> str:
         sys.exit("ffmpeg not found. Install ffmpeg or `pip install imageio-ffmpeg`.")
 
 
-def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), fade=0.45):
+def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(5.4, 5.8, 5.8, 5.8), fade=0.55):
     frames = sorted(post_dir.glob("*.png"))
     if len(frames) < 2:
         print(f"  [SKIP] Not enough frames in {post_dir}")
@@ -59,7 +59,8 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
     has_spin_x = SPIN_X_PNG.exists()
     total_dur = sum(durs) - fade * (len(frames) - 1)
     if has_music:
-        inputs += ["-stream_loop", "-1", "-i", str(AUDIO_FILE)]
+        for _ in range(3):
+            inputs += ["-i", str(AUDIO_FILE)]
     else:
         inputs += ["-f", "lavfi", "-t", f"{total_dur:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
 
@@ -90,7 +91,7 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
 
     audio_idx = len(frames)
     if has_spin_x:
-        x_idx = audio_idx + 1
+        x_idx = audio_idx + (3 if has_music else 1)
         # Smooth continuous rotating X logo matching hrsolutionx.com (.dynamic-x)
         filters.append(
             f"[{x_idx}:v]format=rgba,scale=340:340,"
@@ -101,9 +102,12 @@ def build_reel_mp4(ffmpeg: str, post_dir: Path, durations=(2.8, 3.3, 3.3, 3.6), 
     else:
         filters.append("[vbase]format=yuv420p[vout]")
     if has_music:
+        a0, a1, a2 = audio_idx, audio_idx + 1, audio_idx + 2
         filters.append(
-            f"[{audio_idx}:a]atrim=0:{total_dur:.2f},afade=t=in:st=0:d=0.6,"
-            f"afade=t=out:st={max(0, total_dur - 1.2):.2f}:d=1.2,volume=0.85[aout]"
+            f"[{a0}:a][{a1}:a]acrossfade=d=1.5:c1=qsin:c2=qsin[ax1];"
+            f"[ax1][{a2}:a]acrossfade=d=1.5:c1=qsin:c2=qsin[aloop];"
+            f"[aloop]atrim=0:{total_dur:.2f},afade=t=in:st=0:d=0.7,"
+            f"afade=t=out:st={max(0, total_dur - 1.5):.2f}:d=1.5,volume=0.85[aout]"
         )
     else:
         filters.append(f"[{audio_idx}:a]atrim=0:{total_dur:.2f}[aout]")
@@ -146,7 +150,7 @@ def main():
     langs = ["tr", "en"] if args.lang == "all" else [args.lang]
     for lang in langs:
         for post in reels:
-            if post.get("prebuilt"):
+            if post.get("prebuilt") or post.get("bespoke"):
                 continue
             folder = f"{post['id']}_{post['format']}_{post['slug']}"
             post_dir = OUT_DIR / lang / folder

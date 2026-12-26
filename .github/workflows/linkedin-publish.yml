@@ -50,10 +50,14 @@ jobs:
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             DRY_FLAG="--dry-run"
           fi
+          if [ -z "$LINKEDIN_ACCESS_TOKEN" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
+            echo "LINKEDIN_ACCESS_TOKEN secret not configured yet (use native LinkedIn scheduled posts or add LinkedIn API secrets). Skipping API publish."
+            exit 0
+          fi
           if [ -n "$POST_ID" ]; then
             python3 linkedin/publish_linkedin.py --post "$POST_ID" --lang "$LANG" $DRY_FLAG
           else
-            python3 linkedin/publish_linkedin.py --next --once-per-day --lang "$LANG" $DRY_FLAG
+            python3 linkedin/publish_linkedin.py --next --once-per-day --min-date 2026-12-28 --lang "$LANG" $DRY_FLAG
           fi
       - name: Save LinkedIn published queue state
         if: ${{ inputs.dry_run != true }}
@@ -63,5 +67,8 @@ jobs:
           git add linkedin/published_linkedin.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(linkedin): record published LinkedIn post"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 3
+            done
           fi

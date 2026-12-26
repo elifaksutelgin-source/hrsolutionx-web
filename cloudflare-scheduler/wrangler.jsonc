@@ -10,9 +10,8 @@
     }
   },
   "triggers": {
-    // 10:12 İstanbul (07:12 UTC) Instagram.
-    // LinkedIn 09:30 (06:30 UTC) cron'u token'lar eklenene kadar kapalı: "30 6 * * *"
-    "crons": ["12 7 * * *"]
+    // 10:00 İstanbul (07:00 UTC) Instagram + LinkedIn (2026-12-28 Pazartesi itibarıyla)
+    "crons": ["0 7 * * *"]
   },
   "vars": {
     "GH_OWNER": "elifaksutelgin-source",
