@@ -83,6 +83,7 @@ def adapt_caption_for_linkedin(caption: str) -> str:
     txt = txt.replace("bioda", "hrsolutionx.com adresinde")
     txt = txt.replace("in our bio", "at hrsolutionx.com")
     txt = txt.replace("via our bio", "at hrsolutionx.com")
+    txt = re.sub(r"hrsolutionx\.com (adresinde|üzerinden|adresini)\s*\(hrsolutionx\.com\)", r"hrsolutionx.com \1", txt)
     return txt.strip()
 
 
@@ -155,7 +156,7 @@ def main():
 
     token = os.getenv("LINKEDIN_ACCESS_TOKEN", "").strip()
     person_urn = os.getenv("LINKEDIN_PERSON_URN", "").strip()
-    org_urn = os.getenv("LINKEDIN_ORG_URN", "").strip()
+    org_urn = os.getenv("LINKEDIN_ORG_URN", "").strip() or "urn:li:organization:145579186"
 
     if args.verify:
         if not token:
